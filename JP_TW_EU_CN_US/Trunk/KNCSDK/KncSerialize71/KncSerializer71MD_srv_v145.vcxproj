@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release_US|Win32"><Configuration>Release_US</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><ProjectName>KncSerializer71MD</ProjectName><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><PlatformToolset>v145</PlatformToolset><CharacterSet>MultiByte</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\lib_v145_srv\</OutDir><IntDir>$(ProjectDir)srv_v145/</IntDir><TargetName>KncSerializer71MD</TargetName>
+    <IncludePath>$(IncludePath)</IncludePath><LibraryPath>$(LibraryPath)</LibraryPath></PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization><RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary><LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode><MultiProcessorCompilation>true</MultiProcessorCompilation><WarningLevel>Level1</WarningLevel>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType><ExceptionHandling>Sync</ExceptionHandling>
+      <AdditionalOptions>/Zc:forScope- /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;ZLIB_WINAPI;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_USING_V110_SDK71_;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;BOOST_ALL_NO_LIB;WINVER=0x0601;_WIN32_WINNT=0x0601;_WIN32_WINDOWS=0x0601;_WIN32_IE=0x0A00;_CONVERT_VS_2010;_USE_32BIT_TIME_T;CRYPTOPP_DISABLE_ASM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\compat_v145;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\Include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\Src;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\Src\lua5.0.2\include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\Src\lua5.0.2;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\Boost\boost_1_44_0;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader><DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile><PreprocessorDefinitions>NDEBUG;_AFXDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions><Culture>0x0412</Culture></ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem><EntryPointSymbol></EntryPointSymbol><GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>libc;msvcp71.lib;msvcr71.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers><LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Include\Serializer\ByteOrder.cpp" />
+    <ClCompile Include="..\Include\Serializer\SerBuffer.cpp" />
+    <ClCompile Include="..\Include\Serializer\Serializer.cpp" />
+    <ClCompile Include="..\Include\Serializer\zlib\adler32.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\compress.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\crc32.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\deflate.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\inffast.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\inflate.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\inftrees.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\trees.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\uncompr.c" />
+    <ClCompile Include="..\Include\Serializer\zlib\zutil.c" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.targets" />
+</Project>
