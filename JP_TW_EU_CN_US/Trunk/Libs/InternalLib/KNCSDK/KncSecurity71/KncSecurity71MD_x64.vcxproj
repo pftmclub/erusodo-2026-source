@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><ProjectName>KncSecurity71MD</ProjectName><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><PlatformToolset>v145</PlatformToolset><CharacterSet>MultiByte</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\lib_x64\</OutDir><IntDir>$(ProjectDir)$(Configuration)_x64\</IntDir><TargetName>KncSecurity71MD</TargetName></PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization><RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary><LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode><MultiProcessorCompilation>true</MultiProcessorCompilation><WarningLevel>Level1</WarningLevel>
+      <PreprocessorDefinitions>RIFT_X64;WIN32;NDEBUG;_LIB;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_HAS_ITERATOR_DEBUGGING=0;CRYPTOPP_DISABLE_ASM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Include_2010;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Src;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Src\lua5.0.2\include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\Boost\boost_1_44_0;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\compat_v145;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader><DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Include\cryptopp\3way.cpp" />
+    <ClCompile Include="..\Include\cryptopp\adler32.cpp" />
+    <ClCompile Include="..\Include\cryptopp\algebra.cpp" />
+    <ClCompile Include="..\Include\cryptopp\algparam.cpp" />
+    <ClCompile Include="..\Include\cryptopp\arc4.cpp" />
+    <ClCompile Include="..\Include\cryptopp\asn.cpp" />
+    <ClCompile Include="..\Include\cryptopp\base32.cpp" />
+    <ClCompile Include="..\Include\cryptopp\base64.cpp" />
+    <ClCompile Include="..\Include\cryptopp\basecode.cpp" />
+    <ClCompile Include="..\Include\cryptopp\bfinit.cpp" />
+    <ClCompile Include="..\Include\cryptopp\blowfish.cpp" />
+    <ClCompile Include="..\Include\cryptopp\blumshub.cpp" />
+    <ClCompile Include="..\Include\cryptopp\camellia.cpp" />
+    <ClCompile Include="..\Include\cryptopp\cast.cpp" />
+    <ClCompile Include="..\Include\cryptopp\casts.cpp" />
+    <ClCompile Include="..\Include\cryptopp\cbcmac.cpp" />
+    <ClCompile Include="..\Include\cryptopp\channels.cpp" />
+    <ClCompile Include="..\Include\cryptopp\crc.cpp" />
+    <ClCompile Include="..\Include\cryptopp\cryptlib.cpp" />
+    <ClCompile Include="..\Include\cryptopp\default.cpp" />
+    <ClCompile Include="..\Include\cryptopp\des.cpp" />
+    <ClCompile Include="..\Include\cryptopp\dessp.cpp" />
+    <ClCompile Include="..\Include\cryptopp\dh.cpp" />
+    <ClCompile Include="..\Include\cryptopp\dh2.cpp" />
+    <ClCompile Include="..\Include\cryptopp\dll.cpp" />
+    <ClCompile Include="..\Include\cryptopp\dsa.cpp" />
+    <ClCompile Include="..\Include\cryptopp\ec2n.cpp" />
+    <ClCompile Include="..\Include\cryptopp\eccrypto.cpp" />
+    <ClCompile Include="..\Include\cryptopp\ecp.cpp" />
+    <ClCompile Include="..\Include\cryptopp\elgamal.cpp" />
+    <ClCompile Include="..\Include\cryptopp\eprecomp.cpp" />
+    <ClCompile Include="..\Include\cryptopp\esign.cpp" />
+    <ClCompile Include="..\Include\cryptopp\files.cpp" />
+    <ClCompile Include="..\Include\cryptopp\filters.cpp" />
+    <ClCompile Include="..\Include\cryptopp\fips140.cpp" />
+    <ClCompile Include="..\Include\cryptopp\fipstest.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gf256.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gf2_32.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gf2n.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gfpcrypt.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gost.cpp" />
+    <ClCompile Include="..\Include\cryptopp\gzip.cpp" />
+    <ClCompile Include="..\Include\cryptopp\haval.cpp" />
+    <ClCompile Include="..\Include\cryptopp\hex.cpp" />
+    <ClCompile Include="..\Include\cryptopp\hmac.cpp" />
+    <ClCompile Include="..\Include\cryptopp\hrtimer.cpp" />
+    <ClCompile Include="..\Include\cryptopp\ida.cpp" />
+    <ClCompile Include="..\Include\cryptopp\idea.cpp" />
+    <ClCompile Include="..\Include\cryptopp\integer.cpp" />
+    <ClCompile Include="..\Include\cryptopp\iterhash.cpp" />
+    <ClCompile Include="..\Include\cryptopp\luc.cpp" />
+    <ClCompile Include="..\Include\cryptopp\mars.cpp" />
+    <ClCompile Include="..\Include\cryptopp\marss.cpp" />
+    <ClCompile Include="..\Include\cryptopp\md2.cpp" />
+    <ClCompile Include="..\Include\cryptopp\md4.cpp" />
+    <ClCompile Include="..\Include\cryptopp\md5.cpp" />
+    <ClCompile Include="..\Include\cryptopp\md5mac.cpp" />
+    <ClCompile Include="..\Include\cryptopp\misc.cpp" />
+    <ClCompile Include="..\Include\cryptopp\modes.cpp" />
+    <ClCompile Include="..\Include\cryptopp\modexppc.cpp" />
+    <ClCompile Include="..\Include\cryptopp\mqueue.cpp" />
+    <ClCompile Include="..\Include\cryptopp\mqv.cpp" />
+    <ClCompile Include="..\Include\cryptopp\nbtheory.cpp" />
+    <ClCompile Include="..\Include\cryptopp\network.cpp" />
+    <ClCompile Include="..\Include\cryptopp\oaep.cpp" />
+    <ClCompile Include="..\Include\cryptopp\osrng.cpp" />
+    <ClCompile Include="..\Include\cryptopp\panama.cpp" />
+    <ClCompile Include="..\Include\cryptopp\pch.cpp" />
+    <ClCompile Include="..\Include\cryptopp\pkcspad.cpp" />
+    <ClCompile Include="..\Include\cryptopp\polynomi.cpp" />
+    <ClCompile Include="..\Include\cryptopp\pssr.cpp" />
+    <ClCompile Include="..\Include\cryptopp\pubkey.cpp" />
+    <ClCompile Include="..\Include\cryptopp\queue.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rabin.cpp" />
+    <ClCompile Include="..\Include\cryptopp\randpool.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rc2.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rc5.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rc6.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rdtables.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rijndael.cpp" />
+    <ClCompile Include="..\Include\cryptopp\ripemd.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rng.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rsa.cpp" />
+    <ClCompile Include="..\Include\cryptopp\rw.cpp" />
+    <ClCompile Include="..\Include\cryptopp\safer.cpp" />
+    <ClCompile Include="..\Include\cryptopp\seal.cpp" />
+    <ClCompile Include="..\Include\cryptopp\serpent.cpp" />
+    <ClCompile Include="..\Include\cryptopp\sha.cpp" />
+    <ClCompile Include="..\Include\cryptopp\shacal2.cpp" />
+    <ClCompile Include="..\Include\cryptopp\shark.cpp" />
+    <ClCompile Include="..\Include\cryptopp\sharkbox.cpp" />
+    <ClCompile Include="..\Include\cryptopp\simple.cpp" />
+    <ClCompile Include="..\Include\cryptopp\skipjack.cpp" />
+    <ClCompile Include="..\Include\cryptopp\socketft.cpp" />
+    <ClCompile Include="..\Include\cryptopp\square.cpp" />
+    <ClCompile Include="..\Include\cryptopp\squaretb.cpp" />
+    <ClCompile Include="..\Include\cryptopp\strciphr.cpp" />
+    <ClCompile Include="..\Include\cryptopp\tea.cpp" />
+    <ClCompile Include="..\Include\cryptopp\tftables.cpp" />
+    <ClCompile Include="..\Include\cryptopp\tiger.cpp" />
+    <ClCompile Include="..\Include\cryptopp\tigertab.cpp" />
+    <ClCompile Include="..\Include\cryptopp\trdlocal.cpp" />
+    <ClCompile Include="..\Include\cryptopp\ttmac.cpp" />
+    <ClCompile Include="..\Include\cryptopp\twofish.cpp" />
+    <ClCompile Include="..\Include\cryptopp\wait.cpp" />
+    <ClCompile Include="..\Include\cryptopp\wake.cpp" />
+    <ClCompile Include="..\Include\cryptopp\whrlpool.cpp" />
+    <ClCompile Include="..\Include\cryptopp\winpipes.cpp" />
+    <ClCompile Include="..\Include\cryptopp\xtr.cpp" />
+    <ClCompile Include="..\Include\cryptopp\xtrcrypt.cpp" />
+    <ClCompile Include="..\Include\cryptopp\zdeflate.cpp" />
+    <ClCompile Include="..\Include\cryptopp\zinflate.cpp" />
+    <ClCompile Include="..\Include\cryptopp\zlib.cpp" />
+    <ClCompile Include="..\Include\KncSecurity\ByteStream.cpp" />
+    <ClCompile Include="..\Include\KncSecurity\KncSecurity.cpp" />
+    <ClCompile Include="..\Include\KncSecurity\SADatabase.cpp" />
+    <ClCompile Include="..\Include\KncSecurity\SecureBuffer.cpp" />
+    <ClCompile Include="..\Include\KncSecurity\SecurityAssociation.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

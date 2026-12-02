@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><ProjectName>KncLua71MD</ProjectName><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>StaticLibrary</ConfigurationType><PlatformToolset>v145</PlatformToolset><CharacterSet>MultiByte</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\lib_v145\</OutDir><IntDir>$(ProjectDir)Release_v145\</IntDir><TargetName>KncLua71MD</TargetName></PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization><RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary><LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode><MultiProcessorCompilation>true</MultiProcessorCompilation><WarningLevel>Level1</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_HAS_ITERATOR_DEBUGGING=0;_USE_32BIT_TIME_T;CRYPTOPP_DISABLE_ASM;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Include_2010;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Src;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\InternalLib\KNCSDK\Src\lua5.0.2\include;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\Boost\boost_1_44_0;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\compat_v145;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader><DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\Src\luabind\class.cpp" />
+    <ClCompile Include="..\Src\luabind\class_info.cpp" />
+    <ClCompile Include="..\Src\luabind\class_registry.cpp" />
+    <ClCompile Include="..\Src\luabind\class_rep.cpp" />
+    <ClCompile Include="..\Src\luabind\create_class.cpp" />
+    <ClCompile Include="..\Src\luabind\error.cpp" />
+    <ClCompile Include="..\Src\luabind\find_best_match.cpp" />
+    <ClCompile Include="..\Src\luabind\function.cpp" />
+    <ClCompile Include="..\Src\luabind\implicit_cast.cpp" />
+    <ClCompile Include="..\Src\luabind\link_compatibility.cpp" />
+    <ClCompile Include="..\Src\luabind\object.cpp" />
+    <ClCompile Include="..\Src\luabind\object_rep.cpp" />
+    <ClCompile Include="..\Src\luabind\open.cpp" />
+    <ClCompile Include="..\Src\luabind\pcall.cpp" />
+    <ClCompile Include="..\Src\luabind\ref.cpp" />
+    <ClCompile Include="..\Src\luabind\scope.cpp" />
+    <ClCompile Include="..\Src\luabind\stack_content_by_name.cpp" />
+    <ClCompile Include="..\Src\luabind\weak_ref.cpp" />
+    <ClCompile Include="..\Src\luabind\wrapper_base.cpp" />
+    <ClCompile Include="..\Src\lua5.0.2\lapi.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lauxlib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lbaselib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lcode.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ldblib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ldebug.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ldo.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ldump.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lfunc.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lgc.c" />
+    <ClCompile Include="..\Src\lua5.0.2\liolib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\llex.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lmathlib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lmem.c" />
+    <ClCompile Include="..\Src\lua5.0.2\loadlib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lobject.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lopcodes.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lparser.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lstate.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lstring.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lstrlib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ltable.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ltablib.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ltests.c" />
+    <ClCompile Include="..\Src\lua5.0.2\ltm.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lua.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lundump.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lvm.c" />
+    <ClCompile Include="..\Src\lua5.0.2\lzio.c" />
+    <ClCompile Include="..\Src\lua_tinker.cpp" />
+    <ClCompile Include="..\Src\lua5.1.4\lapi.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lauxlib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lbaselib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lcode.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ldblib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ldebug.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ldo.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ldump.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lfunc.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lgc.c" />
+    <ClCompile Include="..\Src\lua5.1.4\linit.c" />
+    <ClCompile Include="..\Src\lua5.1.4\liolib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\llex.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lmathlib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lmem.c" />
+    <ClCompile Include="..\Src\lua5.1.4\loadlib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lobject.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lopcodes.c" />
+    <ClCompile Include="..\Src\lua5.1.4\loslib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lparser.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lstate.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lstring.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lstrlib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ltable.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ltablib.c" />
+    <ClCompile Include="..\Src\lua5.1.4\ltm.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lua.c" />
+    <ClCompile Include="..\Src\lua5.1.4\luac.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lundump.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lvm.c" />
+    <ClCompile Include="..\Src\lua5.1.4\lzio.c" />
+    <ClCompile Include="..\Src\lua5.1.4\print.c" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
