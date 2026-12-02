@@ -1,0 +1,50 @@
+﻿g_pUIDialog:SetName("DLG_OKMsgBox")
+g_pUIDialog:SetPos(250, 300)
+g_pUIDialog:SetCustomButtonMouseOverSndFile("UI_MouseOver_01.ogg")
+g_pUIDialog:SetCustomButtonMouseUpSndFile("UI_MouseClick_01.ogg")
+g_pUIDialog:SetModal(false)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:SetEnableMoveByDrag(true)
+g_pUIDialog:SetLayer(X2_DIALOG_LAYER.XDL_POP_UP)
+
+g_pStaticDeleteUnitPopupWindow = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticDeleteUnitPopupWindow)
+g_pStaticDeleteUnitPopupWindow:SetName("StaticOKMsgBoxBG")
+g_pStaticDeleteUnitPopupWindow:AddString({
+	MSG = STR_ID_1307,
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(196, 34)
+})
+
+g_pBackGroundDeleteUnitPopupWindow = g_pUIDialog:CreatePicture()
+
+g_pStaticDeleteUnitPopupWindow:AddPicture(g_pBackGroundDeleteUnitPopupWindow)
+g_pBackGroundDeleteUnitPopupWindow:SetTex("DLG_UI_Common_Texture_GUI_FLOW_win_01.TGA", "NEW_WIN_POPUP_01")
+g_pBackGroundDeleteUnitPopupWindow:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 0)
+})
+
+g_pButtonOk = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonOk)
+g_pButtonOk:SetName("ButtonMsgBoxOK")
+g_pButtonOk:SetNormalTex("DLG_UI_Button_NEW_GUI_01.tga", "Bt__popup_Ok_N")
+g_pButtonOk:SetOverTex("DLG_UI_Button_NEW_GUI_01.tga", "Bt__popup_Ok_Over")
+g_pButtonOk:SetDownTex("DLG_UI_Button_NEW_GUI_01.tga", "Bt__popup_Ok_Over")
+g_pButtonOk:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(151, 84)
+})
+g_pButtonOk:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(151, 84)
+})
+g_pButtonOk:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(152, 85)
+})

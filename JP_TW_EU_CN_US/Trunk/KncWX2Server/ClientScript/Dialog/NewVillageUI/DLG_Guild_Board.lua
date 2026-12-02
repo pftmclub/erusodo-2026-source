@@ -1,0 +1,1667 @@
+﻿g_pStaticGuildBoard = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildBoard)
+g_pStaticGuildBoard:SetName("StaticGuildBoard")
+g_pUIDialog:SetFront(true)
+g_pUIDialog:SetCloseCustomUIEventID(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_EXIT)
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(0, 0, 0))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(460, 493, 0))
+
+for iter_0_0 = 0, 4 do
+	g_pUIDialog:AddDummyPos(D3DXVECTOR3(54, 162 + iter_0_0 * 50, 0))
+end
+
+g_pPicture_BG_A_01 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildBoard:AddPicture(g_pPicture_BG_A_01)
+g_pPicture_BG_A_01:SetTex("DLG_UI_Common_Texture06.TGA", "BG_A_LEFT")
+g_pPicture_BG_A_01:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(-2, 0)
+})
+
+g_pPicture_BG_A_02 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildBoard:AddPicture(g_pPicture_BG_A_02)
+g_pPicture_BG_A_02:SetTex("DLG_UI_Common_Texture06.TGA", "BG_A_CENTER")
+g_pPicture_BG_A_02:SetPoint({
+	ADD_SIZE_X = 629,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(35, 0)
+})
+
+g_pPicture_BG_A_03 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildBoard:AddPicture(g_pPicture_BG_A_03)
+g_pPicture_BG_A_03:SetTex("DLG_UI_Common_Texture06.TGA", "BG_A_RIGHT")
+g_pPicture_BG_A_03:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(666, 0)
+})
+
+g_pRadioButtonHenir = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioButtonHenir)
+g_pRadioButtonHenir:SetFixOverByCheck(true)
+g_pRadioButtonHenir:SetShowOffBGByCheck(true)
+g_pRadioButtonHenir:SetName("RadioButton_Henir")
+g_pRadioButtonHenir:SetNormalTex("DLG_UI_Button14.tga", "Guild_AD_Normal")
+g_pRadioButtonHenir:SetOverTex("DLG_UI_Button14.tga", "Guild_AD_over")
+g_pRadioButtonHenir:SetCheckedTex("DLG_UI_Button14.tga", "Guild_AD_down")
+g_pRadioButtonHenir:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(23, 57)
+})
+g_pRadioButtonHenir:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(23, 57)
+})
+g_pRadioButtonHenir:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(23, 57),
+	RIGHT_BOTTOM = D3DXVECTOR2(109, 91)
+})
+g_pRadioButtonHenir:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(26, 53)
+})
+g_pRadioButtonHenir:SetGroupID(1)
+g_pRadioButtonHenir:SetChecked(true)
+g_pRadioButtonHenir:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_GUILD_AD_TAP)
+
+g_pRadioRegDate = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioRegDate)
+g_pRadioRegDate:SetFixOverByCheck(true)
+g_pRadioRegDate:SetShowOffBGByCheck(true)
+g_pRadioRegDate:SetName("RadioRegDate")
+g_pRadioRegDate:SetNormalTex("DLG_UI_Button14_A.tga", "Ordering_Normal")
+g_pRadioRegDate:SetOverTex("DLG_UI_Button14_A.tga", "Ordering_Over")
+g_pRadioRegDate:SetCheckedTex("DLG_UI_Button14_A.tga", "Ordering_Over")
+g_pRadioRegDate:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(37, 101)
+})
+g_pRadioRegDate:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(36, 100)
+})
+g_pRadioRegDate:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(36, 100),
+	RIGHT_BOTTOM = D3DXVECTOR2(117, 120)
+})
+g_pRadioRegDate:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(36, 100)
+})
+g_pRadioRegDate:SetGroupID(2)
+g_pRadioRegDate:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_REG_DATE)
+g_pRadioRegDate:SetGuideDesc(STR_ID_4915)
+
+g_pRadioGuildNew = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioGuildNew)
+g_pRadioGuildNew:SetFixOverByCheck(true)
+g_pRadioGuildNew:SetShowOffBGByCheck(true)
+g_pRadioGuildNew:SetName("RadioGuildNew")
+g_pRadioGuildNew:SetNormalTex("DLG_UI_Button14.tga", "Guild_AD_Sub_C_Normal")
+g_pRadioGuildNew:SetOverTex("DLG_UI_Button14.tga", "Guild_AD_Sub_C_Over")
+g_pRadioGuildNew:SetCheckedTex("DLG_UI_Button14.tga", "Guild_AD_Sub_C_Over")
+g_pRadioGuildNew:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(124, 101)
+})
+g_pRadioGuildNew:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(124, 101)
+})
+g_pRadioGuildNew:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(124, 101),
+	RIGHT_BOTTOM = D3DXVECTOR2(179, 121)
+})
+g_pRadioGuildNew:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(124, 101)
+})
+g_pRadioGuildNew:SetGroupID(2)
+g_pRadioGuildNew:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_GUILD_NEW)
+g_pRadioGuildNew:SetGuideDesc(STR_ID_4906)
+
+g_pRadioGuildHot = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioGuildHot)
+g_pRadioGuildHot:SetFixOverByCheck(true)
+g_pRadioGuildHot:SetShowOffBGByCheck(true)
+g_pRadioGuildHot:SetName("RadioGuildHot")
+g_pRadioGuildHot:SetNormalTex("DLG_UI_Button14.tga", "Guild_AD_Sub_D_Normal")
+g_pRadioGuildHot:SetOverTex("DLG_UI_Button14.tga", "Guild_AD_Sub_D_Over")
+g_pRadioGuildHot:SetCheckedTex("DLG_UI_Button14.tga", "Guild_AD_Sub_D_Over")
+g_pRadioGuildHot:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(183, 102)
+})
+g_pRadioGuildHot:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(182, 102)
+})
+g_pRadioGuildHot:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(183, 101),
+	RIGHT_BOTTOM = D3DXVECTOR2(240, 121)
+})
+g_pRadioGuildHot:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(182, 102)
+})
+g_pRadioGuildHot:SetGroupID(2)
+g_pRadioGuildHot:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_GUILD_HOT)
+g_pRadioGuildHot:SetGuideDesc(STR_ID_4907)
+
+g_pRadioGuildNumMember = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioGuildNumMember)
+g_pRadioGuildNumMember:SetFixOverByCheck(true)
+g_pRadioGuildNumMember:SetShowOffBGByCheck(true)
+g_pRadioGuildNumMember:SetName("RadioGuildNumMember")
+g_pRadioGuildNumMember:SetNormalTex("DLG_UI_Button14.tga", "Guild_AD_Sub_A_Normal")
+g_pRadioGuildNumMember:SetOverTex("DLG_UI_Button14.tga", "Guild_AD_Sub_A_Over")
+g_pRadioGuildNumMember:SetCheckedTex("DLG_UI_Button14.tga", "Guild_AD_Sub_A_Over")
+g_pRadioGuildNumMember:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(245, 102)
+})
+g_pRadioGuildNumMember:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(244, 101)
+})
+g_pRadioGuildNumMember:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(245, 102),
+	RIGHT_BOTTOM = D3DXVECTOR2(312, 121)
+})
+g_pRadioGuildNumMember:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(244, 101)
+})
+g_pRadioGuildNumMember:SetGroupID(2)
+g_pRadioGuildNumMember:SetChecked(true)
+g_pRadioGuildNumMember:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_GUILD_NUM_MEMBER)
+g_pRadioGuildNumMember:SetGuideDesc(STR_ID_4904)
+
+g_pRadioGuildLevel = g_pUIDialog:CreateRadioButton()
+
+g_pUIDialog:AddControl(g_pRadioGuildLevel)
+g_pRadioGuildLevel:SetFixOverByCheck(true)
+g_pRadioGuildLevel:SetShowOffBGByCheck(true)
+g_pRadioGuildLevel:SetName("RadioGuildLevel")
+g_pRadioGuildLevel:SetNormalTex("DLG_UI_Button14.tga", "Guild_AD_Sub_B_Normal")
+g_pRadioGuildLevel:SetOverTex("DLG_UI_Button14.tga", "Guild_AD_Sub_B_over")
+g_pRadioGuildLevel:SetCheckedTex("DLG_UI_Button14.tga", "Guild_AD_Sub_B_over")
+g_pRadioGuildLevel:SetBGPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(328, 101)
+})
+g_pRadioGuildLevel:SetBGMouseOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(328, 101)
+})
+g_pRadioGuildLevel:SetRBPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(328, 101),
+	RIGHT_BOTTOM = D3DXVECTOR2(385, 121)
+})
+g_pRadioGuildLevel:SetCheckPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(328, 101)
+})
+g_pRadioGuildLevel:SetGroupID(2)
+g_pRadioGuildLevel:SetCustomMsgChecked(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_SELECT_GUILD_LEVEL)
+g_pRadioGuildLevel:SetGuideDesc(STR_ID_4905)
+
+g_pButton_exit = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_exit)
+g_pButton_exit:SetName("_exit")
+g_pButton_exit:SetNormalTex("DLG_UI_Button01.tga", "exit_NORMAL")
+g_pButton_exit:SetOverTex("DLG_UI_Button01.tga", "exit_OVER")
+g_pButton_exit:SetDownTex("DLG_UI_Button01.tga", "exit_OVER")
+g_pButton_exit:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(659, 20)
+})
+g_pButton_exit:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(655, 16)
+})
+g_pButton_exit:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(656, 17)
+})
+g_pButton_exit:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_EXIT)
+
+g_pButtonL_arrow = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonL_arrow)
+g_pButtonL_arrow:SetName("Button_Larrow")
+g_pButtonL_arrow:SetNormalTex("DLG_UI_BUTTON01.tga", "L_arrow_normal")
+g_pButtonL_arrow:SetOverTex("DLG_UI_BUTTON01.tga", "L_arrow_over")
+g_pButtonL_arrow:SetDownTex("DLG_UI_BUTTON01.tga", "L_arrow_over")
+g_pButtonL_arrow:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(576, 100)
+})
+g_pButtonL_arrow:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(576, 99)
+})
+g_pButtonL_arrow:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(577, 100)
+})
+g_pButtonL_arrow:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_PREV_PAGE)
+
+g_pButtonR_arrow = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonR_arrow)
+g_pButtonR_arrow:SetName("Button_Rarrow")
+g_pButtonR_arrow:SetNormalTex("DLG_UI_BUTTON01.tga", "R_arrow_normal")
+g_pButtonR_arrow:SetOverTex("DLG_UI_BUTTON01.tga", "R_arrow_over")
+g_pButtonR_arrow:SetDownTex("DLG_UI_BUTTON01.tga", "R_arrow_over")
+g_pButtonR_arrow:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(655, 100)
+})
+g_pButtonR_arrow:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(654, 99)
+})
+g_pButtonR_arrow:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(655, 100)
+})
+g_pButtonR_arrow:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_NEXT_PAGE)
+
+g_pPicture_page = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildBoard:AddPicture(g_pPicture_page)
+g_pPicture_page:SetTex("DLG_UI_COMMON_TEXTURE01.TGA", "page_bar")
+g_pPicture_page:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(594, 98)
+})
+
+g_pStatic_number = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStatic_number)
+g_pStatic_number:SetName("Static_PageNumber")
+g_pStatic_number:AddString({
+	MSG = "1/3",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(622, 103),
+	COLOR = D3DXCOLOR(0, 0, 0, 0.7)
+})
+
+g_pStaticGuildName1 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName1)
+g_pStaticGuildName1:SetName("StaticGuildName1")
+g_pStaticGuildName1:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 171),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildName2 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName2)
+g_pStaticGuildName2:SetName("StaticGuildName2")
+g_pStaticGuildName2:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 218),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildName3 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName3)
+g_pStaticGuildName3:SetName("StaticGuildName3")
+g_pStaticGuildName3:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 265),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildName4 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName4)
+g_pStaticGuildName4:SetName("StaticGuildName4")
+g_pStaticGuildName4:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 312),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildName5 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName5)
+g_pStaticGuildName5:SetName("StaticGuildName5")
+g_pStaticGuildName5:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 359),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildName6 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildName6)
+g_pStaticGuildName6:SetName("StaticGuildName6")
+g_pStaticGuildName6:AddString({
+	MSG = "WWWWWWWWWWWW",
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(37, 406),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pStaticGuildLevel1 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel1)
+g_pStaticGuildLevel1:SetName("StaticGuildLevel1")
+g_pStaticGuildLevel1:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 170),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum1_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel1:AddPicture(g_pPictureNum1_100)
+g_pPictureNum1_100:SetTex2("PC_0.dds")
+g_pPictureNum1_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 161),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 161),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum1_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel1:AddPicture(g_pPictureNum1_10)
+g_pPictureNum1_10:SetTex2("PC_0.dds")
+g_pPictureNum1_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 161),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 161),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum1_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel1:AddPicture(g_pPictureNum1_1)
+g_pPictureNum1_1:SetTex2("PC_0.dds")
+g_pPictureNum1_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 161),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 161),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticGuildLevel2 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel2)
+g_pStaticGuildLevel2:SetName("StaticGuildLevel2")
+g_pStaticGuildLevel2:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 217),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum2_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel2:AddPicture(g_pPictureNum2_100)
+g_pPictureNum2_100:SetTex2("PC_0.dds")
+g_pPictureNum2_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 210),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 210),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum2_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel2:AddPicture(g_pPictureNum2_10)
+g_pPictureNum2_10:SetTex2("PC_0.dds")
+g_pPictureNum2_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 210),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 210),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum2_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel2:AddPicture(g_pPictureNum2_1)
+g_pPictureNum2_1:SetTex2("PC_0.dds")
+g_pPictureNum2_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 210),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 210),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticGuildLevel3 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel3)
+g_pStaticGuildLevel3:SetName("StaticGuildLevel3")
+g_pStaticGuildLevel3:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 264),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum3_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel3:AddPicture(g_pPictureNum3_100)
+g_pPictureNum3_100:SetTex2("PC_0.dds")
+g_pPictureNum3_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 259),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 259),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum3_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel3:AddPicture(g_pPictureNum3_10)
+g_pPictureNum3_10:SetTex2("PC_0.dds")
+g_pPictureNum3_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 259),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 259),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum3_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel3:AddPicture(g_pPictureNum3_1)
+g_pPictureNum3_1:SetTex2("PC_0.dds")
+g_pPictureNum3_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 259),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 259),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticGuildLevel4 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel4)
+g_pStaticGuildLevel4:SetName("StaticGuildLevel4")
+g_pStaticGuildLevel4:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 311),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum4_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel4:AddPicture(g_pPictureNum4_100)
+g_pPictureNum4_100:SetTex2("PC_0.dds")
+g_pPictureNum4_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 308),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 308),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum4_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel4:AddPicture(g_pPictureNum4_10)
+g_pPictureNum4_10:SetTex2("PC_0.dds")
+g_pPictureNum4_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 308),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 308),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum4_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel4:AddPicture(g_pPictureNum4_1)
+g_pPictureNum4_1:SetTex2("PC_0.dds")
+g_pPictureNum4_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 308),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 308),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticGuildLevel5 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel5)
+g_pStaticGuildLevel5:SetName("StaticGuildLevel5")
+g_pStaticGuildLevel5:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 358),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum5_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel5:AddPicture(g_pPictureNum5_100)
+g_pPictureNum5_100:SetTex2("PC_0.dds")
+g_pPictureNum5_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum5_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel5:AddPicture(g_pPictureNum5_10)
+g_pPictureNum5_10:SetTex2("PC_0.dds")
+g_pPictureNum5_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum5_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel5:AddPicture(g_pPictureNum5_1)
+g_pPictureNum5_1:SetTex2("PC_0.dds")
+g_pPictureNum5_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticGuildLevel6 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuildLevel6)
+g_pStaticGuildLevel6:SetName("StaticGuildLevel6")
+g_pStaticGuildLevel6:AddString({
+	MSG = "12",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(201, 405),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPictureNum6_100 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel6:AddPicture(g_pPictureNum6_100)
+g_pPictureNum6_100:SetTex2("PC_0.dds")
+g_pPictureNum6_100:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(110, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(110, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum6_10 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel6:AddPicture(g_pPictureNum6_10)
+g_pPictureNum6_10:SetTex2("PC_0.dds")
+g_pPictureNum6_10:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(128, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(128, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pPictureNum6_1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuildLevel6:AddPicture(g_pPictureNum6_1)
+g_pPictureNum6_1:SetTex2("PC_0.dds")
+g_pPictureNum6_1:SetPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(146, 357),
+	RIGHT_BOTTOM = D3DXVECTOR2(146, 357),
+	COLOR = D3DXCOLOR(1, 1, 0, 1)
+})
+
+g_pStaticAdvertiseMessage1 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage1)
+g_pStaticAdvertiseMessage1:SetName("StaticAdvertiseMessage1")
+g_pStaticAdvertiseMessage1:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 170),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pStaticAdvertiseMessage2 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage2)
+g_pStaticAdvertiseMessage2:SetName("StaticAdvertiseMessage2")
+g_pStaticAdvertiseMessage2:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 217),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pStaticAdvertiseMessage3 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage3)
+g_pStaticAdvertiseMessage3:SetName("StaticAdvertiseMessage3")
+g_pStaticAdvertiseMessage3:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 264),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pStaticAdvertiseMessage4 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage4)
+g_pStaticAdvertiseMessage4:SetName("StaticAdvertiseMessage4")
+g_pStaticAdvertiseMessage4:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 311),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pStaticAdvertiseMessage5 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage5)
+g_pStaticAdvertiseMessage5:SetName("StaticAdvertiseMessage5")
+g_pStaticAdvertiseMessage5:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 358),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pStaticAdvertiseMessage6 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticAdvertiseMessage6)
+g_pStaticAdvertiseMessage6:SetName("StaticAdvertiseMessage6")
+g_pStaticAdvertiseMessage6:AddString({
+	MSG = "일이삼사오육칠팔구십일이삼사오육칠팔구십...",
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(257, 405),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pButton_opacity1_1 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_1)
+g_pButton_opacity1_1:SetName("opacity1_1")
+g_pButton_opacity1_1:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_1:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_1:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_1:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 200)
+})
+g_pButton_opacity1_1:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 200)
+})
+g_pButton_opacity1_1:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 200)
+})
+g_pButton_opacity1_1:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity1_2 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_2)
+g_pButton_opacity1_2:SetName("opacity1_2")
+g_pButton_opacity1_2:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_2:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_2:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_2:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 249)
+})
+g_pButton_opacity1_2:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 249)
+})
+g_pButton_opacity1_2:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 249)
+})
+g_pButton_opacity1_2:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity1_3 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_3)
+g_pButton_opacity1_3:SetName("opacity1_3")
+g_pButton_opacity1_3:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_3:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_3:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_3:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 298)
+})
+g_pButton_opacity1_3:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 298)
+})
+g_pButton_opacity1_3:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 298)
+})
+g_pButton_opacity1_3:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity1_4 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_4)
+g_pButton_opacity1_4:SetName("opacity1_4")
+g_pButton_opacity1_4:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_4:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_4:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_4:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 347)
+})
+g_pButton_opacity1_4:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 347)
+})
+g_pButton_opacity1_4:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 347)
+})
+g_pButton_opacity1_4:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity1_5 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_5)
+g_pButton_opacity1_5:SetName("opacity1_5")
+g_pButton_opacity1_5:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_5:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_5:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_5:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 396)
+})
+g_pButton_opacity1_5:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 396)
+})
+g_pButton_opacity1_5:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 396)
+})
+g_pButton_opacity1_5:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity1_6 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity1_6)
+g_pButton_opacity1_6:SetName("opacity1_6")
+g_pButton_opacity1_6:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_6:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_6:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity1_6:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 445)
+})
+g_pButton_opacity1_6:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 445)
+})
+g_pButton_opacity1_6:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(40, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(120, 445)
+})
+g_pButton_opacity1_6:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_1 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_1)
+g_pButton_opacity2_1:SetName("opacity2_1")
+g_pButton_opacity2_1:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_1:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_1:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_1:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 200)
+})
+g_pButton_opacity2_1:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 200)
+})
+g_pButton_opacity2_1:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 160),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 200)
+})
+g_pButton_opacity2_1:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_2 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_2)
+g_pButton_opacity2_2:SetName("opacity2_2")
+g_pButton_opacity2_2:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_2:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_2:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_2:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 249)
+})
+g_pButton_opacity2_2:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 249)
+})
+g_pButton_opacity2_2:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 209),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 249)
+})
+g_pButton_opacity2_2:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_3 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_3)
+g_pButton_opacity2_3:SetName("opacity2_3")
+g_pButton_opacity2_3:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_3:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_3:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_3:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 298)
+})
+g_pButton_opacity2_3:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 298)
+})
+g_pButton_opacity2_3:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 258),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 298)
+})
+g_pButton_opacity2_3:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_4 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_4)
+g_pButton_opacity2_4:SetName("opacity2_4")
+g_pButton_opacity2_4:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_4:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_4:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_4:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 347)
+})
+g_pButton_opacity2_4:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 347)
+})
+g_pButton_opacity2_4:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 307),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 347)
+})
+g_pButton_opacity2_4:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_5 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_5)
+g_pButton_opacity2_5:SetName("opacity2_5")
+g_pButton_opacity2_5:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_5:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_5:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_5:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 396)
+})
+g_pButton_opacity2_5:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 396)
+})
+g_pButton_opacity2_5:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 356),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 396)
+})
+g_pButton_opacity2_5:SetGuideDesc(STR_ID_2573)
+
+g_pButton_opacity2_6 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_opacity2_6)
+g_pButton_opacity2_6:SetName("opacity2_6")
+g_pButton_opacity2_6:SetNormalTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_6:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_6:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButton_opacity2_6:SetNormalPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 445)
+})
+g_pButton_opacity2_6:SetOverPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 445)
+})
+g_pButton_opacity2_6:SetDownPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(300, 405),
+	RIGHT_BOTTOM = D3DXVECTOR2(480, 445)
+})
+g_pButton_opacity2_6:SetGuideDesc(STR_ID_2573)
+
+g_pButtonJoin1 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin1)
+g_pButtonJoin1:SetName("ButtonJoin1")
+g_pButtonJoin1:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin1:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin1:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin1:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 155)
+})
+g_pButtonJoin1:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 153)
+})
+g_pButtonJoin1:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 154)
+})
+g_pButtonJoin1:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin1:AddDummyInt(0)
+
+g_pStaticButtonJoin1 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin1)
+g_pStaticButtonJoin1:SetName("StaticButtonJoin1")
+g_pStaticButtonJoin1:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 158),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill1 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill1)
+g_pButtonSkill1:SetName("ButtonSkill1")
+g_pButtonSkill1:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill1:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill1:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill1:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 177)
+})
+g_pButtonSkill1:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 175)
+})
+g_pButtonSkill1:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 176)
+})
+g_pButtonSkill1:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill1:AddDummyInt(0)
+
+g_pStaticButtonSkill1 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill1)
+g_pStaticButtonSkill1:SetName("StaticButtonSkill1")
+g_pStaticButtonSkill1:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 180),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonJoin2 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin2)
+g_pButtonJoin2:SetName("ButtonJoin2")
+g_pButtonJoin2:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin2:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin2:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin2:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 202)
+})
+g_pButtonJoin2:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 200)
+})
+g_pButtonJoin2:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 201)
+})
+g_pButtonJoin2:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin2:AddDummyInt(1)
+
+g_pStaticButtonJoin2 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin2)
+g_pStaticButtonJoin2:SetName("StaticButtonJoin2")
+g_pStaticButtonJoin2:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 205),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill2 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill2)
+g_pButtonSkill2:SetName("ButtonSkill2")
+g_pButtonSkill2:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill2:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill2:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill2:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 224)
+})
+g_pButtonSkill2:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 222)
+})
+g_pButtonSkill2:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 223)
+})
+g_pButtonSkill2:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill2:AddDummyInt(1)
+
+g_pStaticButtonSkill2 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill2)
+g_pStaticButtonSkill2:SetName("StaticButtonSkill2")
+g_pStaticButtonSkill2:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 227),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonJoin3 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin3)
+g_pButtonJoin3:SetName("ButtonJoin3")
+g_pButtonJoin3:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin3:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin3:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin3:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 249)
+})
+g_pButtonJoin3:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 247)
+})
+g_pButtonJoin3:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 248)
+})
+g_pButtonJoin3:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin3:AddDummyInt(2)
+
+g_pStaticButtonJoin3 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin3)
+g_pStaticButtonJoin3:SetName("StaticButtonJoin3")
+g_pStaticButtonJoin3:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 252),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill3 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill3)
+g_pButtonSkill3:SetName("ButtonSkill3")
+g_pButtonSkill3:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill3:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill3:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill3:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 271)
+})
+g_pButtonSkill3:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 269)
+})
+g_pButtonSkill3:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 270)
+})
+g_pButtonSkill3:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill3:AddDummyInt(2)
+
+g_pStaticButtonSkill3 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill3)
+g_pStaticButtonSkill3:SetName("StaticButtonSkill3")
+g_pStaticButtonSkill3:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 274),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonJoin4 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin4)
+g_pButtonJoin4:SetName("ButtonJoin4")
+g_pButtonJoin4:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin4:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin4:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin4:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 296)
+})
+g_pButtonJoin4:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 294)
+})
+g_pButtonJoin4:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 295)
+})
+g_pButtonJoin4:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin4:AddDummyInt(3)
+
+g_pStaticButtonJoin4 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin4)
+g_pStaticButtonJoin4:SetName("StaticButtonJoin4")
+g_pStaticButtonJoin4:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 299),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill4 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill4)
+g_pButtonSkill4:SetName("ButtonSkill4")
+g_pButtonSkill4:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill4:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill4:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill4:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 318)
+})
+g_pButtonSkill4:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 316)
+})
+g_pButtonSkill4:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 317)
+})
+g_pButtonSkill4:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill4:AddDummyInt(3)
+
+g_pStaticButtonSkill4 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill4)
+g_pStaticButtonSkill4:SetName("StaticButtonSkill4")
+g_pStaticButtonSkill4:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 321),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonJoin5 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin5)
+g_pButtonJoin5:SetName("ButtonJoin5")
+g_pButtonJoin5:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin5:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin5:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin5:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 343)
+})
+g_pButtonJoin5:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 341)
+})
+g_pButtonJoin5:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 342)
+})
+g_pButtonJoin5:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin5:AddDummyInt(4)
+
+g_pStaticButtonJoin5 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin5)
+g_pStaticButtonJoin5:SetName("StaticButtonJoin5")
+g_pStaticButtonJoin5:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 346),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill5 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill5)
+g_pButtonSkill5:SetName("ButtonSkill5")
+g_pButtonSkill5:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill5:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill5:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill5:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 365)
+})
+g_pButtonSkill5:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 363)
+})
+g_pButtonSkill5:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 364)
+})
+g_pButtonSkill5:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill5:AddDummyInt(4)
+
+g_pStaticButtonSkill5 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill5)
+g_pStaticButtonSkill5:SetName("StaticButtonSkill5")
+g_pStaticButtonSkill5:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 368),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonJoin6 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoin6)
+g_pButtonJoin6:SetName("ButtonJoin6")
+g_pButtonJoin6:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonJoin6:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin6:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonJoin6:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 390)
+})
+g_pButtonJoin6:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 388)
+})
+g_pButtonJoin6:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 389)
+})
+g_pButtonJoin6:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN)
+g_pButtonJoin6:AddDummyInt(5)
+
+g_pStaticButtonJoin6 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonJoin6)
+g_pStaticButtonJoin6:SetName("StaticButtonJoin6")
+g_pStaticButtonJoin6:AddString({
+	MSG = STR_ID_4859,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 393),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonSkill6 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonSkill6)
+g_pButtonSkill6:SetName("ButtonSkill6")
+g_pButtonSkill6:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_B_NORMAL")
+g_pButtonSkill6:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill6:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_B_OVER")
+g_pButtonSkill6:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(598, 412)
+})
+g_pButtonSkill6:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(596, 410)
+})
+g_pButtonSkill6:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(597, 411)
+})
+g_pButtonSkill6:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_SKILL)
+g_pButtonSkill6:AddDummyInt(5)
+
+g_pStaticButtonSkill6 = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticButtonSkill6)
+g_pStaticButtonSkill6:SetName("StaticButtonSkill6")
+g_pStaticButtonSkill6:AddString({
+	MSG = STR_ID_4860,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(632, 415),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+
+g_pButtonRegister = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonRegister)
+g_pButtonRegister:SetName("ButtonRegister")
+g_pButtonRegister:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_BG_NORMAL")
+g_pButtonRegister:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_BG_OVER")
+g_pButtonRegister:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_BG_OVER")
+g_pButtonRegister:SetNormalPoint({
+	ADD_SIZE_X = 20,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(241, 442)
+})
+g_pButtonRegister:SetOverPoint({
+	ADD_SIZE_X = 20,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(239, 440)
+})
+g_pButtonRegister:SetDownPoint({
+	ADD_SIZE_X = 18,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(240, 441)
+})
+g_pButtonRegister:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_ADVERTISE)
+
+g_pButtonJoinList = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonJoinList)
+g_pButtonJoinList:SetName("ButtonJoinList")
+g_pButtonJoinList:SetNormalTex("DLG_UI_BUTTON13.tga", "BTN_BG_NORMAL")
+g_pButtonJoinList:SetOverTex("DLG_UI_BUTTON13.tga", "BTN_BG_OVER")
+g_pButtonJoinList:SetDownTex("DLG_UI_BUTTON13.tga", "BTN_BG_OVER")
+g_pButtonJoinList:SetNormalPoint({
+	ADD_SIZE_X = 18,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(341, 442)
+})
+g_pButtonJoinList:SetOverPoint({
+	ADD_SIZE_X = 18,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(339, 440)
+})
+g_pButtonJoinList:SetDownPoint({
+	ADD_SIZE_X = 16,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(340, 441)
+})
+g_pButtonJoinList:SetCustomMsgMouseUp(UI_GUILD_BOARD_CUSTOM_MSG.UGBCM_PUSH_JOIN_LIST)
+
+g_pCommonStatic = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pCommonStatic)
+g_pCommonStatic:SetName("g_pCommonStatic")
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4853,
+	FONT_INDEX = XUF_DODUM_20_BOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(23, 24),
+	COLOR = D3DXCOLOR(0.3, 0.3, 0.3, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4853,
+	FONT_INDEX = XUF_DODUM_20_BOLD,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(20, 21),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4854,
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(78, 134),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4856,
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(202, 134),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4855,
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(311, 134),
+	COLOR = D3DXCOLOR(0.4, 0.4, 0.4, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4857,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(289, 446),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})
+g_pCommonStatic:AddString({
+	MSG = STR_ID_4858,
+	FONT_INDEX = XUF_DODUM_11_NORMAL,
+	FONT_STYLE = FONT_STYLE.FS_SHELL,
+	SORT_FLAG = DRAW_TEXT.DT_CENTER,
+	POS = D3DXVECTOR2(388, 446),
+	COLOR = D3DXCOLOR(1, 1, 0, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0.6, 0.3, 0.1, 1)
+})

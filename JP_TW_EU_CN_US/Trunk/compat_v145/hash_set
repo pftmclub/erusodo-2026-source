@@ -1,0 +1,12 @@
+// ENGINE UPGRADE 2026-11-23 (v145): <hash_set> was removed from MSVC. Accepts a plain hasher or an old hash_compare traits class.
+#pragma once
+#include <unordered_set>
+#include "_rift_hash_traits.h"
+namespace stdext
+{
+	template< class K, class H = std::hash< K >, class A = std::allocator< K > >
+	using hash_set = std::unordered_set< K, typename rift_detail::pick< K, H >::hasher, typename rift_detail::pick< K, H >::equal, A >;
+	template< class K, class H = std::hash< K >, class A = std::allocator< K > >
+	using hash_multiset = std::unordered_multiset< K, typename rift_detail::pick< K, H >::hasher, typename rift_detail::pick< K, H >::equal, A >;
+}
+namespace std { using stdext::hash_set; using stdext::hash_multiset; }

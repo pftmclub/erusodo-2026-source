@@ -1,0 +1,924 @@
+﻿function CalcLevelUpIncreaseSkillPoint(arg_1_0)
+	currSP = 0
+	currSP = arg_1_0 / 10 + 4
+
+	return currSP
+end
+
+g_pSkillTree:AddSealSkillInfo({
+	m_iItemIDList = {
+		270970
+	},
+	m_eUnitClassType = UNIT_CLASS_TYPE.UCT_FIRST_CLASS,
+	m_SkillID = {
+		1209,
+		1214,
+		1223,
+		2006,
+		2407,
+		2414,
+		3208,
+		3214,
+		3225,
+		4005,
+		4215,
+		4220,
+		5209,
+		5012,
+		5018,
+		6005,
+		6012,
+		6222,
+		7211,
+		7215,
+		8209,
+		8009,
+		9007,
+		9016,
+		7224,
+		8220,
+		9024
+	}
+})
+g_pSkillTree:AddSealSkillInfo({
+	m_iItemIDList = {
+		270971
+	},
+	m_eUnitClassType = UNIT_CLASS_TYPE.UCT_FIRST_CLASS,
+	m_SkillID = {
+		1005,
+		1012,
+		1016,
+		2005,
+		2011,
+		2016,
+		3006,
+		3013,
+		3019,
+		4006,
+		4013,
+		4020,
+		5006,
+		5013,
+		5020,
+		6007,
+		6011,
+		6018,
+		7006,
+		7011,
+		8006,
+		8012,
+		9009,
+		9018,
+		7020,
+		8024,
+		9026
+	}
+})
+g_pSkillTree:AddSealSkillInfo({
+	m_iItemIDList = {
+		270972
+	},
+	m_eUnitClassType = UNIT_CLASS_TYPE.UCT_SECOND_CLASS,
+	m_SkillID = {
+		1213,
+		1220,
+		1225,
+		2211,
+		2217,
+		2224,
+		3211,
+		3220,
+		3017,
+		4210,
+		4410,
+		4021,
+		5212,
+		5218,
+		5221,
+		6211,
+		6014,
+		6022,
+		7404,
+		7013,
+		8014,
+		8016,
+		9012,
+		9020,
+		7018,
+		8026,
+		9028
+	}
+})
+g_pSkillTree:AddSealSkillInfo({
+	m_iItemIDList = {
+		270973
+	},
+	m_eUnitClassType = UNIT_CLASS_TYPE.UCT_SECOND_CLASS,
+	m_SkillID = {
+		1404,
+		1409,
+		1414,
+		2403,
+		2408,
+		2416,
+		3403,
+		3409,
+		3231,
+		4407,
+		4409,
+		4418,
+		5406,
+		5414,
+		5413,
+		6405,
+		6410,
+		6416,
+		7405,
+		7409,
+		8405,
+		8408,
+		9408,
+		9413,
+		7417,
+		8414,
+		9418
+	}
+})
+g_pSkillTree:AddSealSkillInfo({
+	m_iItemIDList = {
+		271311
+	},
+	m_eUnitClassType = UNIT_CLASS_TYPE.UCT_SECOND_CLASS,
+	m_SkillID = {
+		1600,
+		1601,
+		1602,
+		2600,
+		2601,
+		2602,
+		3600,
+		3601,
+		3602,
+		4600,
+		4601,
+		4602,
+		5600,
+		5601,
+		5602,
+		6600,
+		6601,
+		6602,
+		7600,
+		7601,
+		8600,
+		8601,
+		9600,
+		9601,
+		7602,
+		8602,
+		9602
+	}
+})
+g_pSkillTree:AddSkillPowerRate_LUA({
+	m_eID = SKILL_POWER_RATE_TYPE.SPRT_BASIC_CLASS,
+	m_Value = {
+		1,
+		1.0225,
+		1.045,
+		1.0675,
+		1.09,
+		1.1125,
+		1.135,
+		1.1575,
+		1.18,
+		1.2025,
+		1.225,
+		1.2475,
+		1.27,
+		1.2925,
+		1.315,
+		1.3375,
+		1.36,
+		1.3825,
+		1.405,
+		1.4275,
+		1.45,
+		1.4725,
+		1.495,
+		1.5175,
+		1.54,
+		1.5625,
+		1.585,
+		1.6075,
+		1.63,
+		1.6525
+	}
+})
+g_pSkillTree:AddSkillPowerRate_LUA({
+	m_eID = SKILL_POWER_RATE_TYPE.SPRT_FIRST_CLASS,
+	m_Value = {
+		1,
+		1.0325,
+		1.065,
+		1.0975,
+		1.13,
+		1.1625,
+		1.195,
+		1.2275,
+		1.26,
+		1.2925,
+		1.325,
+		1.3575,
+		1.39,
+		1.4225,
+		1.455,
+		1.4875,
+		1.52,
+		1.5525,
+		1.585,
+		1.6175,
+		1.65,
+		1.6825,
+		1.715,
+		1.7475,
+		1.78,
+		1.8125,
+		1.845,
+		1.8775,
+		1.91,
+		1.9425
+	}
+})
+g_pSkillTree:AddSkillPowerRate_LUA({
+	m_eID = SKILL_POWER_RATE_TYPE.SPRT_SECOND_CLASS,
+	m_Value = {
+		1,
+		1.045,
+		1.09,
+		1.135,
+		1.18,
+		1.225,
+		1.27,
+		1.315,
+		1.36,
+		1.405,
+		1.45,
+		1.495,
+		1.54,
+		1.585,
+		1.63,
+		1.675,
+		1.72,
+		1.765,
+		1.81,
+		1.855,
+		1.9,
+		1.945,
+		1.99,
+		2.035,
+		2.08,
+		2.125,
+		2.17,
+		2.215,
+		2.26,
+		2.305
+	}
+})
+g_pSkillTree:AddSkillPowerRate_LUA({
+	m_eID = SKILL_POWER_RATE_TYPE.SPRT_SECOND_CLASS2,
+	m_Value = {
+		1,
+		1.075,
+		1.15,
+		1.225,
+		1.3,
+		1.375,
+		1.45,
+		1.525,
+		1.6,
+		1.675,
+		1.75,
+		1.825,
+		1.9,
+		1.975,
+		2.05,
+		2.125,
+		2.2,
+		2.275,
+		2.35,
+		2.425,
+		2.5,
+		2.575,
+		2.65,
+		2.725,
+		2.8,
+		2.875,
+		2.95,
+		3.025,
+		3.1,
+		3.175
+	}
+})
+g_pSkillTree:AddSkillPowerRate_LUA({
+	m_eID = SKILL_POWER_RATE_TYPE.SPRT_HYPER_SKILL,
+	m_Value = {
+		1.2,
+		1.275,
+		1.35,
+		1.425,
+		1.5,
+		1.575,
+		1.65,
+		1.725,
+		1.8,
+		1.875,
+		1.95,
+		2.025,
+		2.1,
+		2.175,
+		2.25,
+		2.325,
+		2.4,
+		2.475,
+		2.55,
+		2.625,
+		2.7,
+		2.775,
+		2.85,
+		2.925,
+		3,
+		3.075,
+		3.15,
+		3.225,
+		3.3,
+		3.375
+	}
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_SWORDMAN,
+	1001,
+	1205,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_VIOLET_MAGE,
+	2001,
+	2200,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_ELVEN_RANGER,
+	3001,
+	3202,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_FIGHTER,
+	4000,
+	4205,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_NASOD,
+	5001,
+	5205,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_IRON_CANNON,
+	6000,
+	6203,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_MARTIAL_ARTIST,
+	7001,
+	7204,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_KNIGHT,
+	8001,
+	8200,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_NASOD_RULER,
+	9000,
+	9200,
+	0,
+	0,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_KNIGHT,
+	1001,
+	1205,
+	1020,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_MAGIC_KNIGHT,
+	1001,
+	1205,
+	1215,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_SHEATH_KNIGHT,
+	1001,
+	1205,
+	1222,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_HIGH_MAGICIAN,
+	2001,
+	2200,
+	2208,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_DARK_MAGICIAN,
+	2001,
+	2200,
+	2215,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_BATTLE_MAGICIAN,
+	2001,
+	2200,
+	2018,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_COMBAT_RANGER,
+	3001,
+	3202,
+	3206,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_SNIPING_RANGER,
+	3001,
+	3202,
+	3215,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_TRAPPING_RANGER,
+	3001,
+	3202,
+	3223,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_SOUL_TAKER,
+	4000,
+	4205,
+	4207,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_OVER_TAKER,
+	4000,
+	4205,
+	4214,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_WEAPON_TAKER,
+	4000,
+	4205,
+	4015,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_EXOTIC_GEAR,
+	5001,
+	5205,
+	5004,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_ARCHITECTURE,
+	5001,
+	5205,
+	5402,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_ELECTRA,
+	5001,
+	5205,
+	5409,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_FURY_GUARDIAN,
+	6000,
+	6203,
+	6206,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_SHOOTING_GUARDIAN,
+	6000,
+	6203,
+	6212,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_SHELLING_GUARDIAN,
+	6000,
+	6203,
+	6412,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_LITTLE_HSIEN,
+	7001,
+	7204,
+	7208,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_LITTLE_DEVIL,
+	7001,
+	7204,
+	7009,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_LITTLE_SPECTER,
+	7001,
+	7204,
+	7414,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_SABER_KNIGHT,
+	8001,
+	8200,
+	8208,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_PYRO_KNIGHT,
+	8001,
+	8200,
+	8211,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_DARK_KNIGHT,
+	8001,
+	8200,
+	8410,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_PSYCHIC_TRACER,
+	9000,
+	9200,
+	9403,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_ARC_TRACER,
+	9000,
+	9200,
+	9409,
+	100,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_TIME_TRACER,
+	9000,
+	9200,
+	9414,
+	101,
+	0,
+	0
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_LORD_KNIGHT,
+	1001,
+	1205,
+	1020,
+	100,
+	1212,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_RUNE_SLAYER,
+	1001,
+	1205,
+	1215,
+	101,
+	1216,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELSWORD_INFINITY_SWORD,
+	1001,
+	1205,
+	1222,
+	100,
+	1226,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_ELEMENTAL_MASTER,
+	2001,
+	2200,
+	2208,
+	101,
+	2212,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_VOID_PRINCESS,
+	2001,
+	2200,
+	2215,
+	101,
+	2218,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARME_DIMENSION_WITCH,
+	2001,
+	2200,
+	2018,
+	100,
+	2222,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_WIND_SNEAKER,
+	3001,
+	3202,
+	3206,
+	100,
+	3209,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_GRAND_ARCHER,
+	3001,
+	3202,
+	3215,
+	101,
+	3222,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_LIRE_NIGHT_WATCHER,
+	3001,
+	3202,
+	3223,
+	100,
+	3227,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_BLADE_MASTER,
+	4000,
+	4205,
+	4207,
+	100,
+	4211,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_RECKLESS_FIST,
+	4000,
+	4205,
+	4214,
+	101,
+	4218,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_RAVEN_VETERAN_COMMANDER,
+	4000,
+	4205,
+	4015,
+	101,
+	4222,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_CODE_NEMESIS,
+	5001,
+	5205,
+	5004,
+	101,
+	5213,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_CODE_EMPRESS,
+	5001,
+	5205,
+	5402,
+	100,
+	5401,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_EVE_BATTLE_SERAPH,
+	5001,
+	5205,
+	5409,
+	101,
+	5411,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_IRON_PALADIN,
+	6000,
+	6203,
+	6206,
+	100,
+	6209,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_DEADLY_CHASER,
+	6000,
+	6203,
+	6212,
+	101,
+	6409,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_CHUNG_TACTICAL_TROOPER,
+	6000,
+	6203,
+	6412,
+	101,
+	6415,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_SAKRA_DEVANAM,
+	7001,
+	7204,
+	7208,
+	100,
+	7213,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_YAMA_RAJA,
+	7001,
+	7204,
+	7009,
+	101,
+	7216,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ARA_ASURA,
+	7001,
+	7204,
+	7414,
+	100,
+	7223,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_GRAND_MASTER,
+	8001,
+	8200,
+	8208,
+	100,
+	8214,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_BLAZING_HEART,
+	8001,
+	8200,
+	8211,
+	101,
+	8217,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ELESIS_CRIMSON_AVENGER,
+	8001,
+	8200,
+	8410,
+	100,
+	8222,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_LUNATIC_PSYKER,
+	9000,
+	9200,
+	9403,
+	101,
+	9010,
+	103
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_MASTERMIND,
+	9000,
+	9200,
+	9409,
+	100,
+	9411,
+	102
+})
+g_pSkillTree:AddDefaultSkill_LUA({
+	UNIT_CLASS.UC_ADD_DIABOLIC_ESPER,
+	9000,
+	9200,
+	9414,
+	101,
+	9415,
+	103
+})

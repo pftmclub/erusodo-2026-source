@@ -1,0 +1,83 @@
+﻿g_pButtonRift0 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonRift0)
+g_pButtonRift0:SetName("Rift_DI_DEVILDOM6_SIDE1")
+g_pButtonRift0:AddDummyInt(DUNGEON_ID.DI_DEVILDOM6_SIDE1)
+g_pButtonRift0:AddDummyInt(DETAIL_LOCAL_TYPE.DLT_DUNGEON)
+g_pButtonRift0:SetNormalTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_N")
+g_pButtonRift0:SetOverTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+IconAni(g_pButtonRift0, "DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift0:SetDownTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift0:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(60, 200)
+})
+g_pButtonRift0:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(60, 200)
+})
+g_pButtonRift0:SetDownPoint({
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -4,
+	ADD_SIZE_X = -4,
+	LEFT_TOP = D3DXVECTOR2(60, 200)
+})
+g_pButtonRift0:SetCustomMsgMouseUp(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_CLICKED)
+g_pButtonRift0:SetCustomMsgMouseOver(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OVER)
+g_pButtonRift0:SetCustomMsgMouseOut(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OUT)
+
+g_pButtonRift1 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonRift1)
+g_pButtonRift1:SetName("Rift_DI_DEVILDOM6_SIDE2")
+g_pButtonRift1:AddDummyInt(DUNGEON_ID.DI_DEVILDOM6_SIDE2)
+g_pButtonRift1:AddDummyInt(DETAIL_LOCAL_TYPE.DLT_DUNGEON)
+g_pButtonRift1:SetNormalTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_N")
+g_pButtonRift1:SetOverTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+IconAni(g_pButtonRift1, "DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift1:SetDownTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift1:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(150, 200)
+})
+g_pButtonRift1:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(150, 200)
+})
+g_pButtonRift1:SetDownPoint({
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -4,
+	ADD_SIZE_X = -4,
+	LEFT_TOP = D3DXVECTOR2(150, 200)
+})
+g_pButtonRift1:SetCustomMsgMouseUp(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_CLICKED)
+g_pButtonRift1:SetCustomMsgMouseOver(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OVER)
+g_pButtonRift1:SetCustomMsgMouseOut(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OUT)
+
+g_pButtonRift2 = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonRift2)
+g_pButtonRift2:SetName("Rift_DI_DEVILDOM6_SIDE3")
+g_pButtonRift2:AddDummyInt(DUNGEON_ID.DI_DEVILDOM6_SIDE3)
+g_pButtonRift2:AddDummyInt(DETAIL_LOCAL_TYPE.DLT_DUNGEON)
+g_pButtonRift2:SetNormalTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_N")
+g_pButtonRift2:SetOverTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+IconAni(g_pButtonRift2, "DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift2:SetDownTex("DLG_Common_Button03_NEW.tga", "Ranox_Ashes_Village_O")
+g_pButtonRift2:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(240, 200)
+})
+g_pButtonRift2:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(240, 200)
+})
+g_pButtonRift2:SetDownPoint({
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -4,
+	ADD_SIZE_X = -4,
+	LEFT_TOP = D3DXVECTOR2(240, 200)
+})
+g_pButtonRift2:SetCustomMsgMouseUp(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_CLICKED)
+g_pButtonRift2:SetCustomMsgMouseOver(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OVER)
+g_pButtonRift2:SetCustomMsgMouseOut(LOCAL_MAP_UI_CUSTOM_MSG.LMUCM_DUNGEON_MOUSE_OUT)

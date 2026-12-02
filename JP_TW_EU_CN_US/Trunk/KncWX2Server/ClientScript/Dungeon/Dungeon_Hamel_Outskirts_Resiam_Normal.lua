@@ -1,0 +1,676 @@
+﻿STAGE_LIST = {
+	OLD_DUNGEON = TRUE,
+	DUNGEON_MAP = {
+		STAGE0 = {
+			SUB_STAGE0 = {
+				0,
+				67
+			},
+			SUB_STAGE1 = {
+				41,
+				37
+			}
+		},
+		STAGE1 = {},
+		STAGE1 = {
+			SUB_STAGE0 = {
+				101,
+				47
+			},
+			SUB_STAGE1 = {
+				142,
+				67
+			},
+			SUB_STAGE2 = {
+				183,
+				87
+			}
+		},
+		STAGE2 = {
+			SUB_STAGE0 = {
+				243,
+				107,
+				TRUE
+			}
+		}
+	},
+	STAGE0 = {
+		WORLD_ID = WORLD_ID.WI_HAMEL_RESIAM_STAGE1,
+		START_MOTION = TRUE,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_SHADOW_WALKER,
+			NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+			NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+			NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP,
+			NPC_UNIT_ID.NUI_EVENT_NPC_HAMEL_RESIAM
+		},
+		SUB_STAGE0 = {
+			END_LINE_SET = 1,
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.5,
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.8,
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ
+				}
+			},
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC,
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_SUB_STAGE,
+					0,
+					1,
+					100
+				}
+			},
+			CURTAIN_GROUP = {
+				{
+					LINE_INDEX = 3,
+					AT_START = FALSE,
+					LOOK_LEFT = TRUE
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						6
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						11
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						13
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						14
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						30
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						23
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						34
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						36
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP,
+					START_POS = {
+						34
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_EVENT_NPC_HAMEL_RESIAM,
+					START_POS = {
+						25
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE,
+					NO_DROP = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		},
+		SUB_STAGE1 = {
+			END_LINE_SET = -1,
+			MAIN_LINE_SET = 2,
+			START_LINE_SET = 1,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.5,
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.8,
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ
+				}
+			},
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_NPC_TYPE,
+				NPC_ID = {
+					NPC_UNIT_ID.NUI_RESIAM_GATE
+				},
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_STAGE,
+					1,
+					0,
+					100
+				}
+			},
+			CURTAIN_GROUP = {
+				{
+					LINE_INDEX = 3,
+					AT_START = TRUE,
+					LOOK_LEFT = FALSE
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						46
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						49
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						62
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						53
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						66
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						69
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						78
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						80
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						82
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP,
+					START_POS = {
+						62
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_RESIAM_GATE,
+					START_POS = {
+						94
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE,
+					NO_DROP = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	},
+	STAGE1 = {
+		WORLD_ID = WORLD_ID.WI_HAMEL_RESIAM_STAGE3,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_SHADOW_WALKER,
+			NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+			NPC_UNIT_ID.NUI_SHADOW_SNIPER,
+			NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+			NPC_UNIT_ID.NUI_LAGUZ,
+			NPC_UNIT_ID.NUI_SHADOW_STINGER,
+			NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+		},
+		SUB_STAGE0 = {
+			END_LINE_SET = 1,
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.5,
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.8,
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ
+				}
+			},
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC,
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_SUB_STAGE,
+					2,
+					1,
+					100
+				}
+			},
+			CURTAIN_GROUP = {
+				{
+					LINE_INDEX = 3,
+					AT_START = FALSE,
+					LOOK_LEFT = TRUE
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_SNIPER,
+					START_POS = {
+						9
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_SNIPER,
+					START_POS = {
+						15
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						4
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						11
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						13
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						7
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						6
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						8
+					}
+				}
+			}
+		},
+		SUB_STAGE1 = {
+			END_LINE_SET = 3,
+			MAIN_LINE_SET = 2,
+			START_LINE_SET = 1,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.5,
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.8,
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ
+				}
+			},
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC,
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_SUB_STAGE,
+					2,
+					2,
+					100
+				}
+			},
+			CURTAIN_GROUP = {
+				{
+					LINE_INDEX = 3,
+					AT_START = TRUE,
+					LOOK_LEFT = FALSE
+				},
+				{
+					LINE_INDEX = 28,
+					AT_START = FALSE,
+					LOOK_LEFT = TRUE
+				}
+			},
+			NPC_GROUP = {
+				{
+					SUB_NPC0 = {
+						SUB_NPC_RATE = 80,
+						NPC_ID = NPC_UNIT_ID.NUI_BOX_HAMEL,
+						START_POS = {
+							22
+						},
+						ACTIVE = FALSE,
+						GAGE_BAR = FALSE
+					},
+					SUB_NPC1 = {
+						SUB_NPC_RATE = 20,
+						NPC_ID = NPC_UNIT_ID.NUI_CHEST,
+						START_POS = {
+							22
+						},
+						ACTIVE = FALSE,
+						GAGE_BAR = FALSE
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						29
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						32
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						39
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						35
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						45
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						47
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						51
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						49
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ,
+					START_POS = {
+						58
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ,
+					START_POS = {
+						59
+					},
+					IS_RIGHT = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		},
+		SUB_STAGE2 = {
+			END_LINE_SET = -1,
+			MAIN_LINE_SET = 4,
+			START_LINE_SET = 3,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.5,
+					NPC_ID = NPC_UNIT_ID.NUI_BLACK_FLOWER_TRAP
+				}
+			},
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 0.8,
+					NPC_ID = NPC_UNIT_ID.NUI_LAGUZ
+				}
+			},
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_NPC_TYPE,
+				NPC_ID = {
+					NPC_UNIT_ID.NUI_RESIAM_BOSS_GATE
+				},
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_STAGE,
+					2,
+					0,
+					100
+				}
+			},
+			CURTAIN_GROUP = {
+				{
+					LINE_INDEX = 28,
+					AT_START = TRUE,
+					LOOK_LEFT = FALSE
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						72
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						86
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						73
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						76
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						84
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						88
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_WALKER,
+					START_POS = {
+						95
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						92
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_SNIPER,
+					START_POS = {
+						103
+					}
+				},
+				{
+					MONSTER_GRADE = 2,
+					BOSS_GAUGE_HP_LINES = 16,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_STINGER,
+					START_POS = {
+						99
+					},
+					HAVE_BOSS_GAGE = TRUE,
+					FOCUS_CAMERA = TRUE,
+					STOP_AT_START_STATE = TRUE,
+					SHOW_BOSS_NAME = TRUE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_RESIAM_BOSS_GATE,
+					START_POS = {
+						114
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE,
+					NO_DROP = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	},
+	STAGE2 = {
+		WORLD_ID = WORLD_ID.WI_HAMEL_RESIAM_BOSS_STAGE,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_SHADOW_MASTER
+		},
+		SUB_STAGE0 = {
+			END_LINE_SET = -1,
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC,
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_GAME,
+					0,
+					0,
+					100
+				}
+			},
+			NPC_GROUP = {
+				{
+					MONSTER_GRADE = 1,
+					BOSS_GAUGE_HP_LINES = 13,
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_MASTER,
+					START_POS = {
+						11
+					},
+					HAVE_BOSS_GAGE = TRUE,
+					FOCUS_CAMERA = TRUE,
+					STOP_AT_START_STATE = TRUE,
+					SHOW_BOSS_NAME = TRUE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_DEFENDER,
+					START_POS = {
+						19
+					},
+					ACTIVE = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_SHADOW_CHARGER,
+					START_POS = {
+						17
+					},
+					IS_RIGHT = TRUE,
+					ACTIVE = FALSE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	}
+}

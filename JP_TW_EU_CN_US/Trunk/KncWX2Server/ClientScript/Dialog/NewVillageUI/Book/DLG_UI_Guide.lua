@@ -1,0 +1,136 @@
+﻿g_pUIDialog:SetLayer(X2_DIALOG_LAYER.XDL_POP_UP)
+g_pUIDialog:SetModal(false)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:SetName("Eliose_Guide_DefaultCover")
+g_pUIDialog:SetCloseCustomUIEventID(BOOK_UI_CUSTOM_MESSAGE.BUCM_EXIT)
+g_pUIDialog:SetPos(5, 5)
+
+g_pStaticGuide = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticGuide)
+g_pStaticGuide:SetName("Eliose_Guide")
+
+g_pPicture_BG1 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuide:AddPicture(g_pPicture_BG1)
+g_pPicture_BG1:SetTex("DLG_UI_Guide01.TGA", "guide1")
+g_pPicture_BG1:SetPoint({
+	ADD_SIZE_Y = 182,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 0)
+})
+
+g_pPicture_BG2 = g_pUIDialog:CreatePicture()
+
+g_pStaticGuide:AddPicture(g_pPicture_BG2)
+g_pPicture_BG2:SetTex("DLG_UI_Guide02.TGA", "guide2")
+g_pPicture_BG2:SetPoint({
+	ADD_SIZE_Y = 182,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(506, 0)
+})
+
+g_pButtonLeft_Page = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonLeft_Page)
+g_pButtonLeft_Page:SetName("Btn_Left_Page")
+g_pButtonLeft_Page:SetNormalTex("DLG_Common_New_Texture03.TGA", "invisible")
+g_pButtonLeft_Page:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButtonLeft_Page:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButtonLeft_Page:SetNormalPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(50, 19)
+})
+g_pButtonLeft_Page:SetOverPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(50, 19)
+})
+g_pButtonLeft_Page:SetDownPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(50, 19)
+})
+g_pButtonLeft_Page:SetCustomMsgMouseUp(BOOK_UI_CUSTOM_MESSAGE.BUCM_PREV_PAGE)
+
+g_pButtonRight_Page = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonRight_Page)
+g_pButtonRight_Page:SetName("Btn_Right_Page")
+g_pButtonRight_Page:SetNormalTex("DLG_Common_New_Texture03.TGA", "invisible")
+g_pButtonRight_Page:SetOverTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButtonRight_Page:SetDownTex("DLG_Common_New_Texture03.tga", "invisible")
+g_pButtonRight_Page:SetNormalPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(512, 19)
+})
+g_pButtonRight_Page:SetOverPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(512, 19)
+})
+g_pButtonRight_Page:SetDownPoint({
+	ADD_SIZE_X = 462,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = 651,
+	LEFT_TOP = D3DXVECTOR2(512, 19)
+})
+g_pButtonRight_Page:SetCustomMsgMouseUp(BOOK_UI_CUSTOM_MESSAGE.BUCM_NEXT_PAGE)
+
+g_pButtonList = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonList)
+g_pButtonList:SetName("Btn_List")
+g_pButtonList:SetNormalTex("DLG_UI_Button13.TGA", "List_normal")
+g_pButtonList:SetOverTex("DLG_UI_Button13.tga", "List_over")
+g_pButtonList:SetDownTex("DLG_UI_Button13.tga", "List_over")
+g_pButtonList:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 66)
+})
+g_pButtonList:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(-9, 58)
+})
+g_pButtonList:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(-7, 59)
+})
+g_pButtonList:SetCustomMsgMouseUp(BOOK_UI_CUSTOM_MESSAGE.BUCM_GOTO_PAGE)
+g_pButtonList:AddDummyInt(0)
+
+g_pButtonEXIT = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonEXIT)
+g_pButtonEXIT:SetName("Btn_EXIT")
+g_pButtonEXIT:SetNormalTex("DLG_UI_Button13.TGA", "Dungeon_exit_normal")
+g_pButtonEXIT:SetOverTex("DLG_UI_Button13.tga", "Dungeon_exit_over")
+g_pButtonEXIT:SetDownTex("DLG_UI_Button13.tga", "Dungeon_exit_over")
+g_pButtonEXIT:SetNormalPoint({
+	ADD_SIZE_X = -10,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -10,
+	LEFT_TOP = D3DXVECTOR2(902, 29)
+})
+g_pButtonEXIT:SetOverPoint({
+	ADD_SIZE_X = -10,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -10,
+	LEFT_TOP = D3DXVECTOR2(902, 29)
+})
+g_pButtonEXIT:SetDownPoint({
+	ADD_SIZE_X = -12,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -12,
+	LEFT_TOP = D3DXVECTOR2(903, 30)
+})
+g_pButtonEXIT:SetCustomMsgMouseUp(BOOK_UI_CUSTOM_MESSAGE.BUCM_EXIT)

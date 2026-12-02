@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release_US|Win32"><Configuration>Release_US</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals"><ProjectName>ChannelServer</ProjectName><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>Application</ConfigurationType><PlatformToolset>v145</PlatformToolset><CharacterSet>Unicode</CharacterSet><UseOfMfc>Dynamic</UseOfMfc></PropertyGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.props" />
+  <PropertyGroup><OutDir>$(ProjectDir)Release_US_v145\</OutDir><IntDir>$(ProjectDir)Release_US_v145/</IntDir><TargetName>ChannelServer</TargetName>
+    <IncludePath>$(IncludePath);C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\DXSDK\Include</IncludePath><LibraryPath>C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\KNCSDK\lib_v145_srv;$(LibraryPath);C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\IntelTBB\tbb22_013oss\ia32\vc7.1\lib;C:\Users\USER\Downloads\Elsword\JP_TW_EU_CN_US\Trunk\Libs\ExternalLib\DXSDK\Lib\x86</LibraryPath></PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization><RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary><LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode><MultiProcessorCompilation>true</MultiProcessorCompilation><WarningLevel>Level1</WarningLevel>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType><ExceptionHandling>Sync</ExceptionHandling>
+      <AdditionalOptions>/Zc:forScope- /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;SERV_COUNTRY_US;_AFXDLL;UNICODE;_UNICODE;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_USING_V110_SDK71_;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;BOOST_ALL_NO_LIB;WINVER=0x0601;_WIN32_WINNT=0x0601;_WIN32_WINDOWS=0x0601;_WIN32_IE=0x0A00;_CONVERT_VS_2010;_USE_32BIT_TIME_T;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\..\compat_v145;../Common;./;..\..\KNCSDK\Include;..\..\Libs\ExternalLib\Boost\boost_1_44_0;..\..\Libs\ExternalLib\IntelTBB\tbb22_013oss\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader><DebugInformationFormat>ProgramDatabase</DebugInformationFormat><ForcedIncludeFiles>_rift_server_force.h;%(ForcedIncludeFiles)</ForcedIncludeFiles><CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <ResourceCompile><PreprocessorDefinitions>NDEBUG;_AFXDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions><Culture>0x0412</Culture></ResourceCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem><EntryPointSymbol>wWinMainCRTStartup</EntryPointSymbol><GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>libc;msvcp71.lib;msvcr71.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers><LargeAddressAware>true</LargeAddressAware>
+      <AdditionalDependencies>C:\Users\User\Downloads\Elsword\Jp_tw_eu_cn_us\Trunk\KncWX2Server\Common\OnlyGlobal\AuthAndBilling\Jp\HanAuthForSvr.lib;C:\Users\User\Downloads\Elsword\Jp_tw_eu_cn_us\Trunk\KncWX2Server\Common\OnlyGlobal\AuthAndBilling\Jp\HanAuthForSvrD.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include=".\ChannelUser.cpp" />
+    <ClCompile Include=".\UserHackingManager.cpp" />
+    <ClCompile Include=".\UserSecurityManager.cpp" />
+    <ClCompile Include=".\ChannelLoginProxy.cpp" />
+    <ClCompile Include=".\ChannelAccountDBThread.cpp" />
+    <ClCompile Include=".\ChannelLogDBThread.cpp" />
+    <ClCompile Include=".\ChannelSMSDBThread.cpp" />
+    <ClCompile Include=".\ChannelNetLayer.cpp" />
+    <ClCompile Include=".\ChannelSimLayer.cpp" />
+    <ClCompile Include="..\Common\ActorManager.cpp" />
+    <ClCompile Include="..\Common\BaseServer.cpp" />
+    <ClCompile Include="..\Common\DBConnectionManager.cpp" />
+    <ClCompile Include="..\Common\HackingProtectionManager.cpp" />
+    <ClCompile Include="..\Common\KAutoPath.cpp" />
+    <ClCompile Include="..\Common\KFolderTraverse.cpp" />
+    <ClCompile Include="..\Common\KFtpWrapper.cpp" />
+    <ClCompile Include="..\Common\KLogReporter.cpp" />
+    <ClCompile Include="..\Common\KncUidType.cpp" />
+    <ClCompile Include="..\Common\KStatisticsLocalLog.cpp" />
+    <ClCompile Include="..\Common\LogManager.cpp" />
+    <ClCompile Include="..\Common\Lottery.cpp" />
+    <ClCompile Include="..\Common\ProxyManager.cpp" />
+    <ClCompile Include="..\Common\PunishmentManager.cpp" />
+    <ClCompile Include="..\Common\ServerLogManager.cpp" />
+    <ClCompile Include="..\Common\SimLayerTickChecker.cpp" />
+    <ClCompile Include="..\Common\SimObject.cpp" />
+    <ClCompile Include="..\Common\SMSPhoneNumberManager.cpp" />
+    <ClCompile Include="..\Common\Statistics.cpp" />
+    <ClCompile Include="..\Common\StringTable.cpp" />
+    <ClCompile Include="..\Common\ThreadStatisticsManager.cpp" />
+    <ClCompile Include="..\Common\TSMEventProcess.cpp" />
+    <ClCompile Include="..\Common\FSM\FSMclass.cpp" />
+    <ClCompile Include="..\Common\FSM\FSMstate.cpp" />
+    <ClCompile Include="..\Common\DefaultFSM.cpp" />
+    <ClCompile Include="..\Common\CHFSM.cpp" />
+    <ClCompile Include="..\Common\Actor.cpp" />
+    <ClCompile Include="..\Common\ActorProxy.cpp" />
+    <ClCompile Include="..\Common\Performer.cpp" />
+    <ClCompile Include="..\Common\Event.cpp" />
+    <ClCompile Include="..\Common\KncSend.cpp" />
+    <ClCompile Include="..\Common\NetError.cpp" />
+    <ClCompile Include="..\Common\DBLayer.cpp" />
+    <ClCompile Include="..\Common\NetLayer.cpp" />
+    <ClCompile Include="..\Common\SimLayer.cpp" />
+    <ClCompile Include="..\Common\ODBC\DBUtil.cpp" />
+    <ClCompile Include="..\Common\ODBC\Odbc.cpp" />
+    <ClCompile Include="..\Common\ClientPacket.cpp" />
+    <ClCompile Include="..\Common\CommonPacket.cpp" />
+    <ClCompile Include="..\Common\ServerPacket.cpp" />
+    <ClCompile Include="..\Common\SystemPacket.cpp" />
+    <ClCompile Include="..\Common\Socket\Accepter.cpp" />
+    <ClCompile Include="..\Common\Socket\CircularQueue.cpp" />
+    <ClCompile Include="..\Common\Socket\IOCP.cpp" />
+    <ClCompile Include="..\Common\Socket\IOThread.cpp" />
+    <ClCompile Include="..\Common\Socket\KTDNUDP.cpp" />
+    <ClCompile Include="..\Common\Socket\LBSUdpEcho.cpp" />
+    <ClCompile Include="..\Common\Socket\NetCommon.cpp" />
+    <ClCompile Include="..\Common\Socket\Session.cpp" />
+    <ClCompile Include="..\Common\Socket\SocketObject.cpp" />
+    <ClCompile Include="..\Common\Socket\UdpEcho.cpp" />
+    <ClCompile Include="..\Common\Socket\X2Packet.cpp" />
+    <ClCompile Include="..\Common\DBThreadManager.cpp" />
+    <ClCompile Include="..\Common\ThreadManager.cpp" />
+    <ClCompile Include="..\Common\ui\DBConnectionDlg.cpp" />
+    <ClCompile Include="..\Common\ui\EditLog.cpp" />
+    <ClCompile Include="..\Common\ui\HookStdio.cpp" />
+    <ClCompile Include="..\Common\ui\ServerApp.cpp" />
+    <ClCompile Include="..\Common\ui\ServerUIDlg.cpp" />
+    <ClCompile Include="..\Common\ui\stdafx.cpp" />
+    <ClCompile Include="..\Common\ui\SubclassWnd.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLCharacterStatTable.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLCheckSumManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLDungeon.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLDungeonManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLDungeonStage.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLDungeonSubStage.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLEnchantItemManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLGUNPCAI.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLInventory.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLItem.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLItemManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLMain.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLMapData.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLQuestManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLRoom.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLSocketItem.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLSquareGame.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLStat.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLUnit.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLUnitManager.cpp" />
+    <ClCompile Include="..\Common\X2Data\XSLUser.cpp" />
+    <ClCompile Include="..\Common\Lua\KLuaManager.cpp" />
+    <ClCompile Include="..\Common\XML\Markup.cpp" />
+    <ClCompile Include="..\Common\Room\RoomManager.cpp" />
+    <ClCompile Include="..\Common\Profiler\Profiler.cpp" />
+    <ClCompile Include="..\Common\RepeatEventFilter\RepeatEventFilter.cpp" />
+    <ClCompile Include="..\Common\Mornitoring\MornitoringManager.cpp" />
+    <ClCompile Include="..\Common\Mail\MailManager.cpp" />
+    <ClCompile Include="..\Common\Mail\X2SMTPMail.cpp" />
+    <ClCompile Include="..\Common\Base64\base64.cpp" />
+    <ClCompile Include="..\Common\GameSysVal\GameSysVal.cpp" />
+    <ClCompile Include="..\Common\UDPRelayChecker\UdpCheckerSession.cpp" />
+    <ClCompile Include="..\Common\UDPRelayChecker\UdpRelayChecker.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventManager.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventScriptManager.cpp" />
+    <ClCompile Include="..\Common\GameEvent\DailyGiftBoxManager.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEvent.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventAdvertisement.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventConnectTime.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventCumulativeTime.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventDefenseDungeon.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventHenirReward.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventItemDrop.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventMonster.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventNotifyMSG.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventQuest.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventQuestItemDrop.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventReward.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventSecretDungeon.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventSpirit.cpp" />
+    <ClCompile Include="..\Common\GameEvent\GameEventTournament.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\Packet\ClientPacket_Global.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\Packet\CommonPacket_Global.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\Packet\ServerPacket_Global.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\Packet\SystemPacket_Global.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\ProcessCommuniationModule\ProcessCommunicationManager.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_US.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Us\K3RComboAuth.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Us\K3RComboAuthManager.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Us\SoapK3R\soapC.c" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Us\SoapK3R\soapClient.c" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Us\SoapK3R\stdsoap2.c" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_TW.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Tw\GASHAuth.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Tw\GASHAuthManager.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_JP.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Jp\PURPLEAuth.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\Jp\PURPLEAuthManager.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_CN.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_TH.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_ID.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\In\ChannelFunizenAuthDBThread.cpp" />
+    <ClCompile Include=".\OnlyGlobal\ChannelUserAuth_IN.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\In\FunizenAuth.cpp" />
+    <ClCompile Include="..\Common\OnlyGlobal\AuthAndBilling\In\FunizenAuthManager.cpp" />
+    <ClCompile Include=".\CCUToolManager.cpp" />
+    <ClCompile Include=".\ChannelScriptRefreshManager.cpp" />
+    <ClCompile Include=".\ChannelScriptRefreshThread.cpp" />
+    <ClCompile Include=".\ChannelServer.cpp" />
+    <ClCompile Include=".\DDOSGuardSimulator.cpp" />
+    <ClCompile Include=".\MachineBlockManager.cpp" />
+    <ClCompile Include=".\ServerSNMaker.cpp" />
+    <ClCompile Include=".\WaitQueueManager.cpp" />
+    <ResourceCompile Include=".\ChannelServer.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)/Microsoft.Cpp.targets" />
+</Project>

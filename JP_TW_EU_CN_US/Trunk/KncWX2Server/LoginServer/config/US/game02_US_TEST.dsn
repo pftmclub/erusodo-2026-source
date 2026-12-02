@@ -1,0 +1,8 @@
+[ODBC]
+DRIVER=SQL Server
+UID=elsword2
+DATABASE=Game02
+APP=Microsoft Data Access Components
+SERVER=172.16.44.3
+PWD=CHANGE_ME
+

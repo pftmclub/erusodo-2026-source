@@ -1,0 +1,31 @@
+﻿g_pUIDialog:SetName("DLG_Wirtting_Note")
+g_pUIDialog:SetPos(300, 200)
+g_pUIDialog:SetModal(false)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:SetLayer(X2_DIALOG_LAYER.XDL_POP_UP)
+g_pUIDialog:SetCloseCustomUIEventID(UI_INVENTORY_MSG.UIM_EXIT_RANDOM_ITEM_NEW)
+
+g_pStaticNote_Loading = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStaticNote_Loading)
+g_pStaticNote_Loading:SetName("g_pStaticNote_Loading")
+
+g_pPictureNote_Loading_BG1 = g_pUIDialog:CreatePicture()
+
+g_pStaticNote_Loading:AddPicture(g_pPictureNote_Loading_BG1)
+g_pPictureNote_Loading_BG1:SetTex("DLG_UI_Common_Texture40.tga", "Note")
+g_pPictureNote_Loading_BG1:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 0)
+})
+
+g_pPictureNote_Loading_BG2 = g_pUIDialog:CreatePicture()
+
+g_pStaticNote_Loading:AddPicture(g_pPictureNote_Loading_BG2)
+g_pPictureNote_Loading_BG2:SetTex("DLG_UI_Common_Texture40.TGA", "Blue_Bar")
+g_pPictureNote_Loading_BG2:SetIndex(1)
+g_pPictureNote_Loading_BG2:SetPoint({
+	ADD_SIZE_X = 306,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(67, 279)
+})

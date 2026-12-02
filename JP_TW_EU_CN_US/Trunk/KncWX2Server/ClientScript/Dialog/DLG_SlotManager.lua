@@ -1,0 +1,6 @@
+﻿g_pUIDialog:SetName("SlotManager")
+g_pUIDialog:SetPos(0, 0)
+g_pUIDialog:SetModal(true)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(30, 147, 0))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(500, 570, 0))

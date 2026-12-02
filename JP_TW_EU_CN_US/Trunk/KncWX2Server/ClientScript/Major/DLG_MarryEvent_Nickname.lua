@@ -1,0 +1,211 @@
+﻿g_pUIDialog:SetName("DLG_MarryEvent_Nickname")
+g_pUIDialog:SetModal(false)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:SetPos(355, 240)
+g_pUIDialog:SetLayer(X2_DIALOG_LAYER.XDL_POP_UP)
+g_pUIDialog:SetCloseCustomUIEventID(UI_INVENTORY_MSG.UIM_USE_PROPOSE_ITEM_CANCLE)
+
+g_pStatic_Search = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStatic_Search)
+g_pStatic_Search:SetName("Search")
+
+g_pPicture_bg = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg)
+g_pPicture_bg:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg1_top")
+g_pPicture_bg:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 0)
+})
+
+g_pPicture_bg = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg)
+g_pPicture_bg:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg1_middle")
+g_pPicture_bg:SetPoint({
+	ADD_SIZE_Y = 139,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 13)
+})
+
+g_pPicture_bg = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg)
+g_pPicture_bg:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg1_bottom")
+g_pPicture_bg:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(0, 153)
+})
+
+g_pPicture_bg2 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg2)
+g_pPicture_bg2:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg2_top")
+g_pPicture_bg2:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(14, 45)
+})
+
+g_pPicture_bg2 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg2)
+g_pPicture_bg2:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg2_middle")
+g_pPicture_bg2:SetPoint({
+	ADD_SIZE_Y = 51,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(14, 53)
+})
+
+g_pPicture_bg2 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg2)
+g_pPicture_bg2:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg2_bottom")
+g_pPicture_bg2:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(14, 105)
+})
+
+g_pPicture_title = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_title)
+g_pPicture_title:SetTex("DLG_UI_Title02.tga", "Search_Friend")
+g_pPicture_title:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(14, 12)
+})
+
+g_pPicture_bg3 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg3)
+g_pPicture_bg3:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg3_top")
+g_pPicture_bg3:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(19, 50)
+})
+
+g_pPicture_bg3 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg3)
+g_pPicture_bg3:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg3_middle")
+g_pPicture_bg3:SetPoint({
+	ADD_SIZE_Y = 41,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(19, 59)
+})
+
+g_pPicture_bg3 = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_bg3)
+g_pPicture_bg3:SetTex("DLG_UI_Common_Texture03.TGA", "community_bg3_bottom")
+g_pPicture_bg3:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(19, 101)
+})
+
+g_pButtonX = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButtonX)
+g_pButtonX:SetName("Cashshop_BuyWindow_Exit")
+g_pButtonX:SetNormalTex("DLG_UI_BUTTON01.tga", "EXIT_NORMAL")
+g_pButtonX:SetOverTex("DLG_UI_BUTTON01.tga", "EXIT_OVER")
+g_pButtonX:SetDownTex("DLG_UI_BUTTON01.tga", "EXIT_OVER")
+g_pButtonX:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(277, 15)
+})
+g_pButtonX:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(273, 11)
+})
+g_pButtonX:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(274, 12)
+})
+g_pButtonX:SetCustomMsgMouseUp(UI_INVENTORY_MSG.UIM_USE_PROPOSE_ITEM_CANCLE)
+
+g_pStatic_Name = g_pUIDialog:CreateStatic()
+
+g_pUIDialog:AddControl(g_pStatic_Name)
+g_pStatic_Name:SetName("Name")
+g_pStatic_Name:AddString({
+	MSG = STR_ID_2603,
+	FONT_INDEX = XUF_DODUM_13_SEMIBOLD,
+	SORT_FLAG = DRAW_TEXT.DT_LEFT,
+	POS = D3DXVECTOR2(28, 58),
+	COLOR = D3DXCOLOR(0.3, 0.3, 0.3, 1),
+	OUTLINE_COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+
+g_pPicture_box = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_box)
+g_pPicture_box:SetTex("DLG_UI_Common_Texture01.TGA", "ed_box2_left")
+g_pPicture_box:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(26, 76)
+})
+
+g_pPicture_box = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_box)
+g_pPicture_box:SetTex("DLG_UI_Common_Texture01.TGA", "ed_box2_middle")
+g_pPicture_box:SetPoint({
+	ADD_SIZE_X = 251,
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(31, 76)
+})
+
+g_pPicture_box = g_pUIDialog:CreatePicture()
+
+g_pStatic_Search:AddPicture(g_pPicture_box)
+g_pPicture_box:SetTex("DLG_UI_Common_Texture01.TGA", "ed_box2_right")
+g_pPicture_box:SetPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(283, 76)
+})
+
+g_pIME_EditName = g_pUIDialog:CreateIMEEditBox()
+
+g_pUIDialog:AddControl(g_pIME_EditName)
+g_pIME_EditName:SetName("IMEEditBoxName")
+g_pIME_EditName:SetTextPoint({
+	CHANGE_TIME = 0,
+	USE_TEXTURE_SIZE = FALSE,
+	LEFT_TOP = D3DXVECTOR2(33, 78),
+	RIGHT_BOTTOM = D3DXVECTOR2(288, 96),
+	COLOR = D3DXCOLOR(0, 0, 0, 1)
+})
+g_pIME_EditName:SetFont(XF_DODUM_15_NORMAL)
+g_pIME_EditName:SetTextColor(0.2, 0.2, 0.2, 1)
+g_pIME_EditName:SetSelectedTextColor(0, 0, 0, 1)
+g_pIME_EditName:SetSelectedBackColor(1, 0, 0, 1)
+g_pIME_EditName:SetCaretColor(0, 0, 0, 1)
+g_pIME_EditName:SetByteLimit(33)
+g_pIME_EditName:SetCustomMsgEnter(UI_INVENTORY_MSG.UIM_USE_PROPOSE_ITEM_OK)
+g_pIME_EditName:RequestFocus()
+
+g_pButton_ok = g_pUIDialog:CreateButton()
+
+g_pUIDialog:AddControl(g_pButton_ok)
+g_pButton_ok:SetName("GroupOk")
+g_pButton_ok:SetNormalTex("DLG_UI_Button05.tga", "ok_button_normal")
+g_pButton_ok:SetOverTex("DLG_UI_Button05.tga", "ok_button_over")
+g_pButton_ok:SetDownTex("DLG_UI_Button05.tga", "ok_button_over")
+g_pButton_ok:SetNormalPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(116, 118)
+})
+g_pButton_ok:SetOverPoint({
+	CHANGE_TIME = 0,
+	LEFT_TOP = D3DXVECTOR2(113, 115)
+})
+g_pButton_ok:SetDownPoint({
+	ADD_SIZE_X = -2,
+	CHANGE_TIME = 0,
+	ADD_SIZE_Y = -2,
+	LEFT_TOP = D3DXVECTOR2(114, 116)
+})
+g_pButton_ok:SetCustomMsgMouseUp(UI_INVENTORY_MSG.UIM_USE_PROPOSE_ITEM_OK)

@@ -1,0 +1,7 @@
+[ODBC]
+DRIVER=SQL Server
+UID=Manager_DB
+DATABASE=ManagerDB
+APP=Microsoft Data Access Components
+SERVER=192.168.199.92,7757
+PWD=CHANGE_ME

@@ -1,0 +1,26 @@
+# Left out of the upload (2026-12-02): files not needed to build - they stay in the project's own folder.
+# Old Boost versions (current builds use boost_1_44_0 only)
+/JP_TW_EU_CN_US/Trunk/Libs/ExternalLib/Boost/boost_1_33_1/
+/JP_TW_EU_CN_US/Trunk/Libs/ExternalLib/Boost/boost_1_43/
+/JP_TW_EU_CN_US/Trunk/Libs/ExternalLib/Boost/boost_1_43_0/
+# build output: client / server programs and their folders, debug maps, local copies
+/JP_TW_EU_CN_US/Trunk/X2/US_SERVICE*/
+/JP_TW_EU_CN_US/Trunk/KncWX2Server/*/Release_*/
+/JP_TW_EU_CN_US/Trunk/KncWX2Server/*/INT_TEST/
+/JP_TW_EU_CN_US/Trunk/KncWX2Server/*/*.exe
+/JP_TW_EU_CN_US/Trunk/KncWX2Server/KR_TEST_Server_EXE/
+/JP_TW_EU_CN_US/Trunk/KncTools/**/bin/Debug/
+/JP_TW_EU_CN_US/Trunk/KncTools/**/bin/Release/
+*.map
+*.pdb
+*.ilk
+*.shipped_backup
+*.local_build
+# installers / redistributables
+/JP_TW_EU_CN_US/Trunk/Libs/ExternalLib/DXSDK/Redist/
+/JP_TW_EU_CN_US/Trunk/Libs/ExternalLib/DXSDK/system/
+/JP_TW_EU_CN_US/Trunk/X2Patcher/*.exe
+# the SDK is already unpacked next to these
+KNCSDK_VS2005.zip
+# over GitHub's 100 MB limit: shipped as Item.lua.zip next to it
+/JP_TW_EU_CN_US/Trunk/KncWX2Server/ClientScript/Major/Item.lua

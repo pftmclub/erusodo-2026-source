@@ -1,0 +1,275 @@
+﻿STAGE_LIST = {
+	DUNGEON_MAP = {
+		STAGE0 = {
+			SUB_STAGE0 = {
+				147,
+				67
+			}
+		},
+		STAGE1 = {
+			SUB_STAGE0 = {
+				209,
+				67
+			}
+		},
+		STAGE2 = {
+			SUB_STAGE0 = {
+				278,
+				67,
+				TRUE
+			}
+		}
+	},
+	STAGE0 = {
+		WORLD_ID = WORLD_ID.WI_RUBEN_RUIN_OF_ELF_STAGE1,
+		START_MOTION = TRUE,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_TREE_KNIGHT,
+			NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+			NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+			NPC_UNIT_ID.NUI_FAIRY_GUARDIAN,
+			NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE
+		},
+		SUB_STAGE0 = {
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			END_LINE_SET = -1,
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2,
+					NPC_ID = NPC_UNIT_ID.NUI_FAIRY_GUARDIAN
+				}
+			},
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_NPC_TYPE,
+				NPC_ID = {
+					NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE
+				},
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_STAGE,
+					1,
+					0,
+					100
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+					START_POS = {
+						5
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						6
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+					START_POS = {
+						10
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						13
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+					START_POS = {
+						17
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_FAIRY_GUARDIAN,
+					START_POS = {
+						27
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_TREE_KNIGHT,
+					START_POS = {
+						24
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_BOX,
+					START_POS = {
+						34
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE,
+					START_POS = {
+						35
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE,
+					NO_DROP = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	},
+	STAGE1 = {
+		WORLD_ID = WORLD_ID.WI_RUBEN_RUIN_OF_ELF_STAGE2,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_TREE_KNIGHT,
+			NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+			NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+			NPC_UNIT_ID.NUI_FAIRY_GUARDIAN,
+			NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE
+		},
+		SUB_STAGE0 = {
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			END_LINE_SET = -1,
+			GO_TYPE = GO_TYPE.GT_RIGHT,
+			NPC_REWARD_RATE = {
+				{
+					REWARD_RATE = 2.5,
+					NPC_ID = NPC_UNIT_ID.NUI_FAIRY_GUARDIAN
+				}
+			},
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_NPC_TYPE,
+				NPC_ID = {
+					NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE
+				},
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_STAGE,
+					2,
+					0,
+					100
+				}
+			},
+			NPC_GROUP = {
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+					START_POS = {
+						20
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						21
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE,
+					START_POS = {
+						32
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						33
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_TREE_KNIGHT,
+					START_POS = {
+						41
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_TREE_KNIGHT,
+					START_POS = {
+						44
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_FAIRY_GUARDIAN,
+					START_POS = {
+						35
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_FAIRY_GUARDIAN,
+					START_POS = {
+						47
+					}
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_BOX,
+					START_POS = {
+						5
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_RUBEN_RUIN_GATE,
+					START_POS = {
+						54
+					},
+					ACTIVE = FALSE,
+					GAGE_BAR = FALSE,
+					NO_DROP = TRUE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	},
+	STAGE2 = {
+		WORLD_ID = WORLD_ID.WI_RUBEN_RUIN_OF_ELF_BOSS_STAGE,
+		READY_NPC = {
+			NPC_UNIT_ID.NUI_PPORU_WILLIAM_NORMAL
+		},
+		SUB_STAGE0 = {
+			MAIN_LINE_SET = 0,
+			START_LINE_SET = -1,
+			END_LINE_SET = -1,
+			GO_TYPE = GO_TYPE.GT_NONE,
+			CLEAR_COND0 = {
+				CLEAR_CONDITION.CC_KILL_NPC_TYPE,
+				NPC_ID = {
+					NPC_UNIT_ID.NUI_PPORU_WILLIAM_NORMAL
+				},
+				NEXT_STAGE0 = {
+					CLEAR_TYPE.CT_GAME,
+					0,
+					0,
+					100
+				}
+			},
+			NPC_GROUP = {
+				{
+					MONSTER_GRADE = 1,
+					BOSS_GAUGE_HP_LINES = 1,
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_NORMAL,
+					START_POS = {
+						5
+					},
+					HAVE_BOSS_GAGE = TRUE,
+					FOCUS_CAMERA = TRUE,
+					STOP_AT_START_STATE = TRUE,
+					SHOW_BOSS_NAME = TRUE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						3
+					},
+					ACTIVE = FALSE
+				},
+				{
+					NPC_ID = NPC_UNIT_ID.NUI_PPORU_WILLIAM_CUTE_THIEF,
+					START_POS = {
+						9
+					},
+					ACTIVE = FALSE
+				}
+			},
+			TRIGGER_LIST = {}
+		}
+	}
+}

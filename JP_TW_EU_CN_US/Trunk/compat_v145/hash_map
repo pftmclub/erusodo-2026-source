@@ -1,0 +1,12 @@
+// ENGINE UPGRADE 2026-11-23 (v145): <hash_map> was removed from MSVC. Accepts a plain hasher or an old hash_compare traits class.
+#pragma once
+#include <unordered_map>
+#include "_rift_hash_traits.h"
+namespace stdext
+{
+	template< class K, class V, class H = std::hash< K >, class A = std::allocator< std::pair< const K, V > > >
+	using hash_map = std::unordered_map< K, V, typename rift_detail::pick< K, H >::hasher, typename rift_detail::pick< K, H >::equal, A >;
+	template< class K, class V, class H = std::hash< K >, class A = std::allocator< std::pair< const K, V > > >
+	using hash_multimap = std::unordered_multimap< K, V, typename rift_detail::pick< K, H >::hasher, typename rift_detail::pick< K, H >::equal, A >;
+}
+namespace std { using stdext::hash_map; using stdext::hash_multimap; }

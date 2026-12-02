@@ -1,0 +1,8 @@
+﻿g_pUIDialog:SetName("PVE_Result_Front")
+g_pUIDialog:SetPos(0, 0)
+g_pUIDialog:SetModal(true)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(-360, -30, 300))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(-100, -30, 200))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(137, -30, 100))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(380, -30, 0))

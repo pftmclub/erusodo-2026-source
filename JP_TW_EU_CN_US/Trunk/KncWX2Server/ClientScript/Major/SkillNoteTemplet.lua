@@ -1,0 +1,1370 @@
+﻿g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_SWORDMAN,
+	MEMO_LIST = {
+		{
+			601001,
+			1000
+		},
+		{
+			601002,
+			1201
+		},
+		{
+			601005,
+			1202
+		},
+		{
+			601008,
+			1001
+		},
+		{
+			601027,
+			1002
+		},
+		{
+			601028,
+			1003
+		},
+		{
+			601029,
+			1200
+		},
+		{
+			601030,
+			1205
+		},
+		{
+			601031,
+			1206
+		},
+		{
+			601032,
+			1207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_KNIGHT,
+	MEMO_LIST = {
+		{
+			601003,
+			1020
+		},
+		{
+			601009,
+			1004
+		},
+		{
+			601007,
+			1204
+		},
+		{
+			601016,
+			1210
+		},
+		{
+			601011,
+			1209
+		},
+		{
+			601017,
+			1006
+		},
+		{
+			601018,
+			1005
+		},
+		{
+			601006,
+			1203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_LORD_KNIGHT,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_MAGIC_KNIGHT,
+	MEMO_LIST = {
+		{
+			601010,
+			1215
+		},
+		{
+			601007,
+			1204
+		},
+		{
+			601019,
+			1217
+		},
+		{
+			601012,
+			1214
+		},
+		{
+			601004,
+			1009
+		},
+		{
+			601020,
+			1010
+		},
+		{
+			601021,
+			1011
+		},
+		{
+			601022,
+			1012
+		},
+		{
+			601006,
+			1203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_RUNE_SLAYER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_SHEATH_KNIGHT,
+	MEMO_LIST = {
+		{
+			601023,
+			1222
+		},
+		{
+			601015,
+			1018
+		},
+		{
+			601007,
+			1204
+		},
+		{
+			601024,
+			1224
+		},
+		{
+			601013,
+			1223
+		},
+		{
+			601025,
+			1015
+		},
+		{
+			601026,
+			1016
+		},
+		{
+			601006,
+			1203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELSWORD_INFINITY_SWORD,
+	MEMO_LIST = {
+		{
+			601014,
+			1221
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_VIOLET_MAGE,
+	MEMO_LIST = {
+		{
+			602001,
+			2200
+		},
+		{
+			602002,
+			2201
+		},
+		{
+			602005,
+			2202
+		},
+		{
+			602006,
+			2203
+		},
+		{
+			602008,
+			2001
+		},
+		{
+			602028,
+			2000
+		},
+		{
+			602029,
+			2002
+		},
+		{
+			602030,
+			2003
+		},
+		{
+			602031,
+			2205
+		},
+		{
+			602032,
+			2206
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_HIGH_MAGICIAN,
+	MEMO_LIST = {
+		{
+			602011,
+			2208
+		},
+		{
+			602016,
+			2207
+		},
+		{
+			602003,
+			2004
+		},
+		{
+			602017,
+			2006
+		},
+		{
+			602018,
+			2007
+		},
+		{
+			602019,
+			2005
+		},
+		{
+			602007,
+			2204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_ELEMENTAL_MASTER,
+	MEMO_LIST = {
+		{
+			602009,
+			2209
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_DARK_MAGICIAN,
+	MEMO_LIST = {
+		{
+			602012,
+			2215
+		},
+		{
+			602004,
+			2010
+		},
+		{
+			602020,
+			2012
+		},
+		{
+			602010,
+			2213
+		},
+		{
+			602021,
+			2214
+		},
+		{
+			602022,
+			2013
+		},
+		{
+			602023,
+			2011
+		},
+		{
+			602007,
+			2204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_VOID_PRINCESS,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_BATTLE_MAGICIAN,
+	MEMO_LIST = {
+		{
+			602024,
+			2018
+		},
+		{
+			602025,
+			2019
+		},
+		{
+			602026,
+			2219
+		},
+		{
+			602013,
+			2220
+		},
+		{
+			602027,
+			2017
+		},
+		{
+			602015,
+			2016
+		},
+		{
+			602007,
+			2204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARME_DIMENSION_WITCH,
+	MEMO_LIST = {
+		{
+			602014,
+			2223
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_ELVEN_RANGER,
+	MEMO_LIST = {
+		{
+			603001,
+			3200
+		},
+		{
+			603002,
+			3003
+		},
+		{
+			603005,
+			3202
+		},
+		{
+			603007,
+			3205
+		},
+		{
+			603008,
+			3001
+		},
+		{
+			603028,
+			3000
+		},
+		{
+			603029,
+			3002
+		},
+		{
+			603030,
+			3201
+		},
+		{
+			603031,
+			3204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_COMBAT_RANGER,
+	MEMO_LIST = {
+		{
+			603009,
+			3206
+		},
+		{
+			603003,
+			3004
+		},
+		{
+			603016,
+			3207
+		},
+		{
+			603011,
+			3208
+		},
+		{
+			603017,
+			3005
+		},
+		{
+			603018,
+			3006
+		},
+		{
+			603006,
+			3203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_WIND_SNEAKER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_SNIPING_RANGER,
+	MEMO_LIST = {
+		{
+			603019,
+			3215
+		},
+		{
+			603010,
+			3216
+		},
+		{
+			603004,
+			3010
+		},
+		{
+			603012,
+			3214
+		},
+		{
+			603020,
+			3011
+		},
+		{
+			603021,
+			3013
+		},
+		{
+			603006,
+			3203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_GRAND_ARCHER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_TRAPPING_RANGER,
+	MEMO_LIST = {
+		{
+			603014,
+			3223
+		},
+		{
+			603022,
+			3015
+		},
+		{
+			603023,
+			3224
+		},
+		{
+			603013,
+			3225
+		},
+		{
+			603024,
+			3228
+		},
+		{
+			603025,
+			3229
+		},
+		{
+			603026,
+			3018
+		},
+		{
+			603027,
+			3019
+		},
+		{
+			603006,
+			3203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_LIRE_NIGHT_WATCHER,
+	MEMO_LIST = {
+		{
+			603015,
+			3016
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_FIGHTER,
+	MEMO_LIST = {
+		{
+			604001,
+			4001
+		},
+		{
+			604002,
+			4201
+		},
+		{
+			604005,
+			4203
+		},
+		{
+			604006,
+			4205
+		},
+		{
+			604008,
+			4000
+		},
+		{
+			604031,
+			4002
+		},
+		{
+			604032,
+			4200
+		},
+		{
+			604033,
+			4202
+		},
+		{
+			604034,
+			4204
+		},
+		{
+			604035,
+			4206
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_SOUL_TAKER,
+	MEMO_LIST = {
+		{
+			604009,
+			4207
+		},
+		{
+			604011,
+			4208
+		},
+		{
+			604016,
+			4004
+		},
+		{
+			604017,
+			4005
+		},
+		{
+			604018,
+			4003
+		},
+		{
+			604019,
+			4006
+		},
+		{
+			604007,
+			4400
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_BLADE_MASTER,
+	MEMO_LIST = {
+		{
+			604003,
+			4007
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_OVER_TAKER,
+	MEMO_LIST = {
+		{
+			604020,
+			4214
+		},
+		{
+			604021,
+			4012
+		},
+		{
+			604022,
+			4216
+		},
+		{
+			604012,
+			4215
+		},
+		{
+			604010,
+			4212
+		},
+		{
+			604023,
+			4213
+		},
+		{
+			604024,
+			4011
+		},
+		{
+			604025,
+			4013
+		},
+		{
+			604007,
+			4400
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_RECKLESS_FIST,
+	MEMO_LIST = {
+		{
+			604004,
+			4010
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_WEAPON_TAKER,
+	MEMO_LIST = {
+		{
+			604014,
+			4015
+		},
+		{
+			604026,
+			4018
+		},
+		{
+			604013,
+			4219
+		},
+		{
+			604027,
+			4220
+		},
+		{
+			604015,
+			4016
+		},
+		{
+			604028,
+			4017
+		},
+		{
+			604029,
+			4019
+		},
+		{
+			604030,
+			4020
+		},
+		{
+			604007,
+			4400
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_RAVEN_VETERAN_COMMANDER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_NASOD,
+	MEMO_LIST = {
+		{
+			605001,
+			5002
+		},
+		{
+			605002,
+			5201
+		},
+		{
+			605005,
+			5202
+		},
+		{
+			605008,
+			5000
+		},
+		{
+			605013,
+			5219
+		},
+		{
+			605026,
+			5001
+		},
+		{
+			605027,
+			5003
+		},
+		{
+			605028,
+			5200
+		},
+		{
+			605029,
+			5205
+		},
+		{
+			605030,
+			5207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_EXOTIC_GEAR,
+	MEMO_LIST = {
+		{
+			605003,
+			5004
+		},
+		{
+			605011,
+			5210
+		},
+		{
+			605009,
+			5208
+		},
+		{
+			605016,
+			5209
+		},
+		{
+			605017,
+			5005
+		},
+		{
+			605018,
+			5006
+		},
+		{
+			605007,
+			5204
+		},
+		{
+			605006,
+			5203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_CODE_NEMESIS,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_ARCHITECTURE,
+	MEMO_LIST = {
+		{
+			605012,
+			5215
+		},
+		{
+			605004,
+			5010
+		},
+		{
+			605019,
+			5011
+		},
+		{
+			605020,
+			5012
+		},
+		{
+			605021,
+			5013
+		},
+		{
+			605007,
+			5204
+		},
+		{
+			605006,
+			5203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_CODE_EMPRESS,
+	MEMO_LIST = {
+		{
+			605010,
+			5214
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_ELECTRA,
+	MEMO_LIST = {
+		{
+			605014,
+			5016
+		},
+		{
+			605015,
+			5017
+		},
+		{
+			605022,
+			5018
+		},
+		{
+			605023,
+			5019
+		},
+		{
+			605024,
+			5024
+		},
+		{
+			605025,
+			5020
+		},
+		{
+			605007,
+			5204
+		},
+		{
+			605006,
+			5203
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_EVE_BATTLE_SERAPH,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_IRON_CANNON,
+	MEMO_LIST = {
+		{
+			606001,
+			6201
+		},
+		{
+			606002,
+			6001
+		},
+		{
+			606005,
+			6203
+		},
+		{
+			606009,
+			6200
+		},
+		{
+			606031,
+			6000
+		},
+		{
+			606032,
+			6002
+		},
+		{
+			606033,
+			6003
+		},
+		{
+			606034,
+			6202
+		},
+		{
+			606035,
+			6205
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_FURY_GUARDIAN,
+	MEMO_LIST = {
+		{
+			606003,
+			6206
+		},
+		{
+			606012,
+			6207
+		},
+		{
+			606018,
+			6006
+		},
+		{
+			606019,
+			6005
+		},
+		{
+			606007,
+			6208
+		},
+		{
+			606020,
+			6004
+		},
+		{
+			606021,
+			6007
+		},
+		{
+			606006,
+			6204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_IRON_PALADIN,
+	MEMO_LIST = {
+		{
+			606010,
+			6008
+		},
+		{
+			606014,
+			6224
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_SHOOTING_GUARDIAN,
+	MEMO_LIST = {
+		{
+			606022,
+			6212
+		},
+		{
+			606008,
+			6214
+		},
+		{
+			606023,
+			6215
+		},
+		{
+			606004,
+			6213
+		},
+		{
+			606011,
+			6012
+		},
+		{
+			606024,
+			6013
+		},
+		{
+			606025,
+			6011
+		},
+		{
+			606006,
+			6204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_DEADLY_CHASER,
+	MEMO_LIST = {
+		{
+			606013,
+			6216
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_SHELLING_GUARDIAN,
+	MEMO_LIST = {
+		{
+			606026,
+			6016
+		},
+		{
+			606016,
+			6221
+		},
+		{
+			606027,
+			6222
+		},
+		{
+			606017,
+			6223
+		},
+		{
+			606028,
+			6220
+		},
+		{
+			606029,
+			6017
+		},
+		{
+			606030,
+			6018
+		},
+		{
+			606006,
+			6204
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_CHUNG_TACTICAL_TROOPER,
+	MEMO_LIST = {
+		{
+			606015,
+			6020
+		},
+		{
+			606014,
+			6224
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARA_MARTIAL_ARTIST,
+	MEMO_LIST = {
+		{
+			607001,
+			7204
+		},
+		{
+			607006,
+			7200
+		},
+		{
+			607007,
+			7203
+		},
+		{
+			607008,
+			7000
+		},
+		{
+			607009,
+			7003
+		},
+		{
+			607030,
+			7001
+		},
+		{
+			607031,
+			7002
+		},
+		{
+			607032,
+			7201
+		},
+		{
+			607033,
+			7205
+		},
+		{
+			607034,
+			7206
+		},
+		{
+			607035,
+			7207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARA_LITTLE_HSIEN,
+	MEMO_LIST = {
+		{
+			607010,
+			7208
+		},
+		{
+			607012,
+			7210
+		},
+		{
+			607018,
+			7211
+		},
+		{
+			607019,
+			7202
+		},
+		{
+			607013,
+			7004
+		},
+		{
+			607020,
+			7006
+		},
+		{
+			607011,
+			7209
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARA_SAKRA_DEVANAM,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARA_LITTLE_DEVIL,
+	MEMO_LIST = {
+		{
+			607021,
+			7009
+		},
+		{
+			607022,
+			7214
+		},
+		{
+			607023,
+			7217
+		},
+		{
+			607024,
+			7215
+		},
+		{
+			607025,
+			7010
+		},
+		{
+			607026,
+			7014
+		},
+		{
+			607027,
+			7015
+		},
+		{
+			607028,
+			7011
+		},
+		{
+			607029,
+			7219
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ARA_YAMA_RAJA,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_KNIGHT,
+	MEMO_LIST = {
+		{
+			608023,
+			8000
+		},
+		{
+			608006,
+			8001
+		},
+		{
+			608024,
+			8002
+		},
+		{
+			608025,
+			8003
+		},
+		{
+			608001,
+			8200
+		},
+		{
+			608026,
+			8201
+		},
+		{
+			608027,
+			8202
+		},
+		{
+			608028,
+			8204
+		},
+		{
+			608029,
+			8205
+		},
+		{
+			608030,
+			8206
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_SABER_KNIGHT,
+	MEMO_LIST = {
+		{
+			608007,
+			8208
+		},
+		{
+			608008,
+			8004
+		},
+		{
+			608009,
+			8203
+		},
+		{
+			608010,
+			8210
+		},
+		{
+			608011,
+			8209
+		},
+		{
+			608012,
+			8005
+		},
+		{
+			608013,
+			8007
+		},
+		{
+			608014,
+			8006
+		},
+		{
+			608015,
+			8207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_GRAND_MASTER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_PYRO_KNIGHT,
+	MEMO_LIST = {
+		{
+			608016,
+			8211
+		},
+		{
+			608017,
+			8213
+		},
+		{
+			608009,
+			8203
+		},
+		{
+			608018,
+			8008
+		},
+		{
+			608019,
+			8009
+		},
+		{
+			608020,
+			8010
+		},
+		{
+			608021,
+			8011
+		},
+		{
+			608022,
+			8012
+		},
+		{
+			608015,
+			8207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_BLAZING_HEART,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_DARK_KNIGHT,
+	MEMO_LIST = {
+		{
+			608009,
+			8203
+		},
+		{
+			608015,
+			8207
+		}
+	}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ELESIS_CRIMSON_AVENGER,
+	MEMO_LIST = {}
+})
+g_pSkillNoteManager:AddSkillNoteTemplet({
+	UNIT_CLASS = UNIT_CLASS.UC_ADD_NASOD_RULER,
+	MEMO_LIST = {
+		{
+			609002,
+			9000
+		},
+		{
+			609003,
+			9001
+		},
+		{
+			609004,
+			9002
+		},
+		{
+			609005,
+			9003
+		},
+		{
+			609006,
+			9004
+		},
+		{
+			609001,
+			9200
+		},
+		{
+			609007,
+			9201
+		},
+		{
+			609008,
+			9202
+		}
+	}
+})

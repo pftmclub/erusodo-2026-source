@@ -1,0 +1,31 @@
+﻿DLGBack = "DLG_Map_Local_Devildom6_Tower_Back_NEW.lua"
+LOCAL_MAP_DLG = "DLG_Map_Local_Devildom6_Tower_Back_NEW.lua"
+BaseWorldStateID = WORLD_MAP_ID.WMI_DEVILDOM
+LocalName = STR_ID_72224
+EnterCondition = {
+	RequireCompletedQuestID = 27590,
+	RequireUnitLevel = 99,
+	RequireClearDungeonID = {}
+}
+PositionData = {
+	AURORA_POS_Y = 80,
+	AURORA_POS_X = -305
+}
+VillageData = {
+	TEX_NAME = "DLG_New_Dungeon_Image5.dds",
+	PIECE_NAME = "Local_Image_Besma_Village",
+	ID = VILLAGE_MAP_ID.VMI_DEVILDOM4,
+	EXPLANATION = STR_ID_1111
+}
+BattleFieldRestData = {
+	ID = VILLAGE_MAP_ID.VMI_DEVILDOM4
+}
+DungeonIDList = {
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_UNDERGROUND_STORY,
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_ABYSS_STORY,
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_GOLDCASTLE_STORY,
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_HILL_STORY,
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_RESIDENCE_STORY,
+	DUNGEON_ID.DI_DEVILDOM6_TOWER_CURSEDTREE_STORY
+}
+BattleFieldIDList = {}

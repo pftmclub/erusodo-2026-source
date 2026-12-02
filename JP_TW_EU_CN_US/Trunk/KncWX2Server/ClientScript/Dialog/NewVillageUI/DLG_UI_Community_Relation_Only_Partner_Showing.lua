@@ -1,0 +1,6 @@
+﻿g_pUIDialog:SetModal(true)
+g_pUIDialog:SetFront(true)
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(31, 145, 0))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(31, 176, 0))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(400, -150, 0.8))
+g_pUIDialog:AddDummyPos(D3DXVECTOR3(-250000, 50000, -500000))

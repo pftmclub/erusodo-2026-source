@@ -1,0 +1,17 @@
+﻿DLGBack = "DLG_Map_Local_China_Back_NEW.lua"
+DLGFront = "DLG_Map_Local_China_Front.lua"
+LOCAL_MAP_DLG = "DLG_Map_Local_China_Back_NEW.lua"
+BaseWorldStateID = WORLD_MAP_ID.WMI_ELLIOS
+EnterCondition = {}
+PositionData = {
+	AURORA_POS_X = -305,
+	AURORA_POS_Y = 80
+}
+DungeonIDList = {
+	DUNGEON_ID.DI_CHINA_EMPEROR_CITY,
+	DUNGEON_ID.DI_CHINA_MAGIC_CITY,
+	DUNGEON_ID.DI_CHINA_ELF_CITY,
+	DUNGEON_ID.DI_CHINA_JANGAN,
+	DUNGEON_ID.DI_CHINA_FACHOK,
+	DUNGEON_ID.DI_CHINA_DEVIL
+}

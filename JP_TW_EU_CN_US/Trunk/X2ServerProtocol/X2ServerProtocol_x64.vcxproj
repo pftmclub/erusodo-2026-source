@@ -1,0 +1,1631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="BR_OPEN_TEST|x64">
+      <Configuration>BR_OPEN_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="BR_SERVICE|x64">
+      <Configuration>BR_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="BR_TEST|x64">
+      <Configuration>BR_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="CN_BETA|x64">
+      <Configuration>CN_BETA</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="CN_INTERNAL|x64">
+      <Configuration>CN_INTERNAL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="CN_SERVICE|x64">
+      <Configuration>CN_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_IN|x64">
+      <Configuration>Debug_IN</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_PH|x64">
+      <Configuration>Debug_PH</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_ID|x64">
+      <Configuration>Debug_ID</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_TH|x64">
+      <Configuration>Debug_TH</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="HK_SERVICE|x64">
+      <Configuration>HK_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="HK_TEST|x64">
+      <Configuration>HK_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ID_INTERNAL|x64">
+      <Configuration>ID_INTERNAL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ID_OPEN_TEST|x64">
+      <Configuration>ID_OPEN_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ID_SERVICE|x64">
+      <Configuration>ID_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="INT_TEST|x64">
+      <Configuration>INT_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="IN_INTERNAL|x64">
+      <Configuration>IN_INTERNAL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="IN_SERVICE|x64">
+      <Configuration>IN_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="IN_TEST|x64">
+      <Configuration>IN_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="JP_OPENTEST|x64">
+      <Configuration>JP_OPENTEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="JP_TEST|x64">
+      <Configuration>JP_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="KR_OPENTEST|x64">
+      <Configuration>KR_OPENTEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="KR_QA_TEST|x64">
+      <Configuration>KR_QA_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="US_SERVICE|x64">
+      <Configuration>US_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="KR_SERVICE|x64">
+      <Configuration>KR_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="KR_TEST_SERVICE|x64">
+      <Configuration>KR_TEST_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="KR_TEST|x64">
+      <Configuration>KR_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="PH_INTERNAL|x64">
+      <Configuration>PH_INTERNAL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="PH_OPEN_TEST|x64">
+      <Configuration>PH_OPEN_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="PH_SERVICE|x64">
+      <Configuration>PH_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_SV|x64">
+      <Configuration>Release_SV</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="TW_INTERNAL|x64">
+      <Configuration>TW_INTERNAL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="TW_SERVICE|x64">
+      <Configuration>TW_SERVICE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="TW_TEST|x64">
+      <Configuration>TW_TEST</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="X2TOOL|x64">
+      <Configuration>X2TOOL</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>X2ServerProtocol</ProjectName>
+    <ProjectGuid>{48BD8842-25A2-4559-926E-C209E839C77B}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'" Label="Configuration">
+    <PlatformToolset>v145</PlatformToolset>
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">..\X2Lib\</OutDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">..\X2Lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">$(ProjectDir)$(Configuration)_x64\</IntDir>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectName)D</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">$(ProjectName)D</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">$(ProjectName)D</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">$(ProjectName)D</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">$(ProjectName)D</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">$(ProjectName)</TargetName>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">$(ProjectName)</TargetName>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">$(SolutionDir)Libs\ExternalLib\Boost\boost_1_44_0;$(SolutionDir)KNCSDK\Include_2010;$(SolutionDir)Libs\ExternalLib\freetype-2.4.11\include;..\KOGGamePerformanceCheck\include;..\XTRAP\Client;..\Steamworks;..\Common;.\;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">$(BOOST_DIR);E:\ProjectX2_SVN\source\ExternalLib\Boost\boost_1_44_0;..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">$(BOOST_DIR);E:\ProjectX2_SVN\source\ExternalLib\Boost\boost_1_44_0;..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">$(BOOST_DIR);..\KNCSDK\Include_2010;$(IncludePath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Include</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(SolutionDir)Libs\ExternalLib\Boost\boost_1_44_0\libs;$(SolutionDir)KNCSDK\lib_2010;$(SolutionDir)Libs\ExternalLib\freetype-2.4.11\libs;..\KOGGamePerformanceCheck\libs;..\XTRAP\Client;..\Steamworks\lib;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;E:\ProjectX2_SVN\source\ExternalLib\Boost\boost_1_44_0\libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;E:\ProjectX2_SVN\source\ExternalLib\Boost\boost_1_44_0\libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">$(ProjectDir)..\lib_x64;$(BOOST_DIR)libs;..\KNCSDK\lib_2010;$(LibraryPath);$(ProjectDir)..\Libs\ExternalLib\DXSDK\Lib</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;_DEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;_CONVERT_VS_2010;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocolD.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <CompileAs>CompileAsCpp</CompileAs>
+      <StringPooling>false</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocolD.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;_DEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;_CONVERT_VS_2010;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocolD.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocolD.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;_DEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocolD.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocolD.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;_DEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocolD.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocolD.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;_DEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocolD.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <OmitFramePointers>false</OmitFramePointers>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <CompileAs>CompileAsCpp</CompileAs>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocolD.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>MaxSpeed</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;X2TOOL;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <Optimization>Full</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+      <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;SERV_COUNTRY_JP;CLIENT_COUNTRY_JP;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;SERV_COUNTRY_JP;CLIENT_COUNTRY_JP;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">
+    <ClCompile>
+      <LanguageStandard>stdcpp14</LanguageStandard>
+      <ConformanceMode>false</ConformanceMode>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\compat_v145;./;./FSM;./Socket;../KncWX2Server/Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RIFT_X64;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_CRT_SECURE_NO_WARNINGS;_CRT_NON_CONFORMING_SWPRINTFS;_WINSOCK_DEPRECATED_NO_WARNINGS;_HAS_AUTO_PTR_ETC=1;_HAS_STD_BYTE=0;_ALLOW_RTCc_IN_STL;_ALLOW_ITERATOR_DEBUG_LEVEL_MISMATCH;_USING_V110_SDK71_;NOMINMAX_OFF;RIFT_V145;BOOST_NO_RVALUE_REFERENCES;WIN32;NDEBUG;_LIB;_HAS_ITERATOR_DEBUGGING=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <ProgramDataBaseFileName>$(IntDir)X2ServerProtocol.pdb</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)X2ServerProtocol.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="KncException.h" />
+    <ClInclude Include="KncSend.h" />
+    <ClInclude Include="KncSmartPtr.h" />
+    <ClInclude Include="KncUidType.h" />
+    <ClInclude Include="..\KncWX2Server\Common\NetError_def.h" />
+    <ClInclude Include="SimObject.h" />
+    <ClInclude Include="ThreadManager.h" />
+    <ClInclude Include="Socket\CircularQueue.h" />
+    <ClInclude Include="Socket\IOCP.h" />
+    <ClInclude Include="Socket\IOThread.h" />
+    <ClInclude Include="Socket\NetCommon.h" />
+    <ClInclude Include="Socket\Overlapped.h" />
+    <ClInclude Include="Socket\Session.h" />
+    <ClInclude Include="Socket\SocketObject.h" />
+    <ClInclude Include="ActorProxy.h" />
+    <ClInclude Include="Performer.h" />
+    <ClInclude Include="Event.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="UserProxy.h" />
+    <ClInclude Include="TRUser.h" />
+    <ClInclude Include="Odbc.h" />
+    <ClInclude Include="X2ServerProtocol.h" />
+    <ClInclude Include="X2ServerProtocolLib.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SimObject.cpp" />
+    <ClCompile Include="ThreadManager.cpp" />
+    <ClCompile Include="Socket\CircularQueue.cpp" />
+    <ClCompile Include="Socket\IOCP.cpp" />
+    <ClCompile Include="Socket\IOThread.cpp" />
+    <ClCompile Include="Socket\NetCommon.cpp" />
+    <ClCompile Include="Socket\Session.cpp" />
+    <ClCompile Include="Socket\SocketObject.cpp" />
+    <ClCompile Include="ActorProxy.cpp" />
+    <ClCompile Include="Performer.cpp" />
+    <ClCompile Include="Event.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_IN|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_PH|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_TH|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_ID|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='HK_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='HK_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='KR_OPENTEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='BR_OPEN_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='KR_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='US_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='BR_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='KR_TEST_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='KR_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='BR_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='INT_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='JP_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='JP_OPENTEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='KR_QA_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='IN_INTERNAL|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='IN_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='IN_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release_SV|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ID_INTERNAL|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='PH_INTERNAL|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ID_OPEN_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='PH_OPEN_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ID_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='PH_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='CN_INTERNAL|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='CN_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='CN_BETA|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='X2TOOL|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='TW_SERVICE|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='TW_TEST|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='TW_INTERNAL|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="UserProxy.cpp" />
+    <ClCompile Include="TRUser.cpp" />
+    <ClCompile Include="Odbc.cpp" />
+    <ClCompile Include="X2ServerProtocol.cpp" />
+  </ItemGroup>
+    <PropertyGroup Label="RiftV145">
+    <OutDir>$(ProjectDir)$(Configuration)_x64\</OutDir>
+    <IntDir>$(ProjectDir)$(Configuration)_x64\</IntDir>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

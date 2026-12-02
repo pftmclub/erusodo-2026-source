@@ -1,0 +1,8 @@
+[ODBC]
+DRIVER=SQL Server
+UID=elsword
+Network=DBMSSOCN
+DATABASE=ES_BILLING
+APP=Microsoft Data Access Components
+SERVER=192.168.134.34
+PWD=CHANGE_ME

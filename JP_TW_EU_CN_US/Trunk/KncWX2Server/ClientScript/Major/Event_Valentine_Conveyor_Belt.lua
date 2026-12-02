@@ -1,0 +1,202 @@
+﻿INIT_SYSTEM = {
+	UNIT_HEIGHT = 0,
+	UNIT_WIDTH = 0,
+	UNIT_LAYER = X2_LAYER.XL_UNIT_0
+}
+INIT_DEVICE = {
+	READY_TEXTURE = {},
+	READY_SOUND = {},
+	READY_XSKIN_MESH = {}
+}
+INIT_MOTION = {
+	MOTION_FILE_NAME = "Motion_Event_Valentine_Conveyor_Belt_Side.x"
+}
+INIT_PHYSIC = {
+	RUN_SPEED = 1200,
+	RELOAD_ACCEL = 2000,
+	DASH_JUMP_SPEED = 2300,
+	WALK_SPEED = 400,
+	G_ACCEL = 4000,
+	MAX_G_SPEED = -2000,
+	JUMP_SPEED = 1500
+}
+INIT_COMPONENT = {
+	MP_CHARGE_RATE = 130,
+	MP_CHANGE_RATE = 1,
+	DIE_FLY = 0,
+	HITTED_TYPE = HITTED_TYPE.HTD_STONE,
+	DAMAGE_DOWN = FALSE,
+	DAMAGE_DOWN = FALSE
+}
+INIT_STATE = {
+	{
+		STATE_NAME = "VELDER_STAGE6_BOSS_TRAP_SWITCH_START",
+		LUA_STATE_START_FUNC = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT_STATE_START"
+	},
+	{
+		STATE_NAME = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+		LUA_FRAME_MOVE_FUNC = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT_FRAME_MOVE"
+	},
+	{
+		STATE_NAME = "VELDER_STAGE6_BOSS_TRAP_SWITCH_PLAY",
+		LUA_FRAME_MOVE_FUNC = "VELDER_STAGE6_BOSS_TRAP_SWITCH_RIGHT_FRAME_MOVE"
+	},
+	WAIT_STATE = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	DOWN_DAMAGE_LAND_BACK = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	BIG_DAMAGE_LAND_FRONT = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	SMALL_DAMAGE_LAND_BACK = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	DAMAGE_REVENGE = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	FLY_DAMAGE_BACK = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	SMALL_DAMAGE_AIR = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	START_STATE = "VELDER_STAGE6_BOSS_TRAP_SWITCH_START",
+	DOWN_DAMAGE_LAND_FRONT = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	UP_DAMAGE = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	BIG_DAMAGE_AIR = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	SMALL_DAMAGE_LAND_FRONT = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	BIG_DAMAGE_LAND_BACK = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	FLY_DAMAGE_FRONT = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT",
+	DOWN_DAMAGE_AIR = "VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT"
+}
+INIT_AI = {
+	TARGET = {
+		TARGET_NEAR_RANGE = 250,
+		TARGET_LOST_RANGE = 9998,
+		TARGET_SUCCESS_RATE = 100,
+		PRESERVE_LAST_TARGET_RATE = 100,
+		TARGET_INTERVAL = 3,
+		TARGET_RANGE = 9999,
+		ATTACK_TARGET_RATE = 100,
+		TARGET_PRIORITY = TARGET_PRIORITY.TP_LOW_HP_FIRST
+	},
+	CHASE_MOVE = {
+		UP_JUMP_RATE = 100,
+		DOWN_DOWN_RATE = 40,
+		WALK_INTERVAL = 3,
+		JUMP_INTERVAL = 5,
+		UP_DOWN_RATE = 20,
+		MOVE_GAP = 160,
+		DOWN_JUMP_RATE = 100,
+		DEST_GAP = 150,
+		DIR_CHANGE_INTERVAL = 0.7,
+		FAR_WALK_RATE = 70,
+		MOVE_SPLIT_RANGE = 600,
+		NEAR_WALK_RATE = 70
+	},
+	PATROL_MOVE = {
+		PATROL_COOL_TIME = 2,
+		PATROL_RANGE = 150,
+		PATROL_BEGIN_RATE = 50,
+		ONLY_THIS_LINE_GROUP = TRUE
+	}
+}
+VELDER_STAGE6_BOSS_TRAP_SWITCH_START = {
+	ANIM_NAME = "wait",
+	PLAY_TYPE = XSKIN_ANIM_PLAYTYPE.XAP_ONE_WAIT,
+	TRANSITION = FALSE,
+	CAN_PUSH_UNIT = TRUE,
+	CAN_PASS_UNIT = TRUE,
+	RIGHT = TRUE,
+	SUPER_ARMOR = TRUE,
+	SUPER_ARMOR_NOT_RED = TRUE,
+	IMMADIATE_PACKET_SEND = TRUE,
+	NEVER_MOVE = TRUE,
+	PARTICLE_SEQ = {},
+	EVENT_PROCESS = {
+		{
+			STATE_CHANGE_TYPE.SCT_MOTION_END,
+			"VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT"
+		}
+	}
+}
+VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT = {
+	ANIM_NAME = "wait",
+	SPEED_Y = 0,
+	SPEED_X = 0,
+	PLAY_TYPE = XSKIN_ANIM_PLAYTYPE.XAP_LOOP,
+	TRANSITION = TRUE,
+	CAN_PUSH_UNIT = FALSE,
+	CAN_PASS_UNIT = TRUE,
+	NEVER_MOVE = TRUE,
+	ALLOW_DIR_CHANGE = FALSE,
+	IMMADIATE_PACKET_SEND = TRUE
+}
+VELDER_STAGE6_BOSS_TRAP_SWITCH_PLAY = {
+	ANIM_NAME = "play",
+	PLAY_TYPE = XSKIN_ANIM_PLAYTYPE.XAP_LOOP,
+	TRANSITION = TRUE,
+	CAN_PUSH_UNIT = FALSE,
+	CAN_PASS_UNIT = TRUE,
+	NEVER_MOVE = TRUE,
+	ALLOW_DIR_CHANGE = FALSE,
+	IMMADIATE_PACKET_SEND = TRUE
+}
+
+function VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT_STATE_START(arg_1_0, arg_1_1, arg_1_2)
+	arg_1_2:SetInt_LUA(0, 0)
+end
+
+function VELDER_STAGE6_BOSS_TRAP_SWITCH_WAIT_FRAME_MOVE(arg_2_0, arg_2_1, arg_2_2)
+	if arg_2_2:AnimEventTimer_LUA(0.001) and arg_2_2:GetInt_LUA(0) == 0 then
+		local var_2_0 = arg_2_1:GetDamageEffect()
+		local var_2_1 = arg_2_2:GetLandPosition_LUA()
+		local var_2_2 = arg_2_2:GetBonePos_LUA("Conveyor_01")
+		local var_2_3 = arg_2_2:GetRotateDegree()
+
+		var_2_2.y = var_2_2.y + 20
+
+		local var_2_4 = var_2_0:CreateInstance_LUA2(arg_2_2, "CONVEYOR_BELT_WAIT_NO_DAMAGE", var_2_2, var_2_1.y, var_2_3)
+
+		arg_2_2:SetDamageEffect_LUA(0, var_2_4)
+		arg_2_2:SetInt_LUA(0, 1)
+	end
+end
+
+function VELDER_STAGE6_BOSS_TRAP_SWITCH_LEFT_FRAME_MOVE(arg_3_0, arg_3_1, arg_3_2)
+	if arg_3_2:AnimEventTimer_LUA(0.001) and arg_3_2:GetInt_LUA(0) == 1 then
+		local var_3_0 = arg_3_1:GetDamageEffect()
+		local var_3_1 = arg_3_2:GetLandPosition_LUA()
+		local var_3_2 = arg_3_2:GetBonePos_LUA("Conveyor_01")
+		local var_3_3 = arg_3_2:GetRotateDegree()
+
+		var_3_2.y = var_3_2.y + 20
+		pEffect = arg_3_2:GetDamageEffect_LUA(0)
+
+		if pEffect ~= nil then
+			var_3_0 = arg_3_1:GetDamageEffect()
+
+			if var_3_0:IsLiveInstance(pEffect) == true then
+				var_3_0:DestroyInstance(pEffect)
+			end
+		end
+
+		arg_3_2:ClearDamageEffect_LUA(0)
+		arg_3_2:SetInt_LUA(0, 2)
+
+		local var_3_4 = var_3_0:CreateInstance_LUA2(arg_3_2, "CONVEYOR_BELT_LEFT_NO_DAMAGE", var_3_2, var_3_1.y, var_3_3)
+	end
+end
+
+function VELDER_STAGE6_BOSS_TRAP_SWITCH_RIGHT_FRAME_MOVE(arg_4_0, arg_4_1, arg_4_2)
+	if arg_4_2:AnimEventTimer_LUA(0.001) and arg_4_2:GetInt_LUA(0) == 1 then
+		local var_4_0 = arg_4_1:GetDamageEffect()
+		local var_4_1 = arg_4_2:GetLandPosition_LUA()
+		local var_4_2 = arg_4_2:GetBonePos_LUA("Conveyor_01")
+		local var_4_3 = arg_4_2:GetRotateDegree()
+
+		var_4_2.y = var_4_2.y + 20
+		pEffect = arg_4_2:GetDamageEffect_LUA(0)
+
+		if pEffect ~= nil then
+			var_4_0 = arg_4_1:GetDamageEffect()
+
+			if var_4_0:IsLiveInstance(pEffect) == true then
+				var_4_0:DestroyInstance(pEffect)
+			end
+		end
+
+		arg_4_2:ClearDamageEffect_LUA(0)
+		arg_4_2:SetInt_LUA(0, 2)
+
+		local var_4_4 = var_4_0:CreateInstance_LUA2(arg_4_2, "CONVEYOR_BELT_RIGHT_NO_DAMAGE", var_4_2, var_4_1.y, var_4_3)
+	end
+end

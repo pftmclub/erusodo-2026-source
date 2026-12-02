@@ -1,0 +1,71 @@
+﻿g_pLineMap:SetLandHeight(0)
+g_pLineMap:SetTeamStartPos(true, D3DXVECTOR3(-1630.96, 142, 0), true, 0)
+g_pLineMap:SetTeamStartPos(true, D3DXVECTOR3(-1490.02, 142, 0), true, 0)
+g_pLineMap:SetTeamStartPos(true, D3DXVECTOR3(-1357.7, 142, 0), true, 0)
+g_pLineMap:SetTeamStartPos(true, D3DXVECTOR3(-1215.18, 142, 0), true, 0)
+g_pLineMap:AddStartPos(1, D3DXVECTOR3(163.054, 142, 0), false, 1)
+g_pLineMap:AddStartPos(2, D3DXVECTOR3(-59.0548, 142, 0), false, 0)
+g_pLineMap:AddStartPos(3, D3DXVECTOR3(811.578, 382, 0), false, 3)
+g_pLineMap:AddStartPos(4, D3DXVECTOR3(396.605, 142, 0), false, 1)
+g_pLineMap:AddStartPos(5, D3DXVECTOR3(820.096, 142, 0), false, 1)
+g_pLineMap:AddStartPos(6, D3DXVECTOR3(1354.69, 142, 0), false, 1)
+g_pLineMap:AddStartPos(7, D3DXVECTOR3(-607.45, 382, 0), false, 2)
+g_pLineMap:AddStartPos(8, D3DXVECTOR3(-761.535, 142, 0), false, 0)
+g_pLineMap:AddStartPos(9, D3DXVECTOR3(-408.06, 142, 0), false, 0)
+g_pLineMap:AddStartPos(10, D3DXVECTOR3(623.359, 142, 0), false, 1)
+g_pLineMap:AddStartPos(11, D3DXVECTOR3(609.573, 382, 0), false, 3)
+g_pLineMap:AddStartPos(12, D3DXVECTOR3(-571.419, 142, 0), false, 0)
+g_pLineMap:AddStartPos(13, D3DXVECTOR3(-758.933, 382, 0), false, 2)
+g_pLineMap:AddStartPos(14, D3DXVECTOR3(991.182, 382, 0), false, 3)
+g_pLineMap:AddStartPos(15, D3DXVECTOR3(978.133, 142, 0), false, 1)
+g_pLineMap:AddStartPos(16, D3DXVECTOR3(-233.662, 142, 0), false, 0)
+g_pLineMap:AddStartPos(17, D3DXVECTOR3(1175.65, 142, 0), false, 1)
+g_pLineMap:AddStartPos(18, D3DXVECTOR3(1700, 142, 0), false, 1)
+g_pLineMap:AddLine_LUA({
+	LINE_SET = 0,
+	NEXT_LINE = 1,
+	JUMP_REL_UP_KEYSTOP_TIME = 0,
+	LINE_NUM = 0,
+	BEFORE_LINE = -1,
+	POTAL_GROUP = 0,
+	LINE_TYPE = LINE_TYPE.LT_NORMAL,
+	LINEMAP_DIRECTION_OPTION = LINEMAP_DIRECTION_OPTION.LDO_NONE,
+	START_POS = D3DXVECTOR3(-1700, 142, 0),
+	END_POS = D3DXVECTOR3(0, 142, 0)
+})
+g_pLineMap:AddLine_LUA({
+	LINE_SET = 0,
+	NEXT_LINE = -1,
+	JUMP_REL_UP_KEYSTOP_TIME = 0,
+	LINE_NUM = 1,
+	BEFORE_LINE = 0,
+	POTAL_GROUP = 0,
+	LINE_TYPE = LINE_TYPE.LT_NORMAL,
+	LINEMAP_DIRECTION_OPTION = LINEMAP_DIRECTION_OPTION.LDO_NONE,
+	START_POS = D3DXVECTOR3(0, 142, 0),
+	END_POS = D3DXVECTOR3(1700, 142, 0)
+})
+g_pLineMap:AddLine_LUA({
+	LINE_SET = 0,
+	NEXT_LINE = -1,
+	JUMP_REL_UP_KEYSTOP_TIME = 0,
+	LINE_NUM = 2,
+	BEFORE_LINE = -1,
+	POTAL_GROUP = 0,
+	LINE_TYPE = LINE_TYPE.LT_NORMAL,
+	LINEMAP_DIRECTION_OPTION = LINEMAP_DIRECTION_OPTION.LDO_NONE,
+	START_POS = D3DXVECTOR3(-1141, 382, 0),
+	END_POS = D3DXVECTOR3(-531, 382, 0)
+})
+g_pLineMap:AddLine_LUA({
+	LINE_SET = 0,
+	NEXT_LINE = -1,
+	JUMP_REL_UP_KEYSTOP_TIME = 0,
+	LINE_NUM = 3,
+	BEFORE_LINE = -1,
+	POTAL_GROUP = 0,
+	LINE_TYPE = LINE_TYPE.LT_NORMAL,
+	LINEMAP_DIRECTION_OPTION = LINEMAP_DIRECTION_OPTION.LDO_NONE,
+	START_POS = D3DXVECTOR3(534, 382, 0),
+	END_POS = D3DXVECTOR3(1144, 382, 0)
+})

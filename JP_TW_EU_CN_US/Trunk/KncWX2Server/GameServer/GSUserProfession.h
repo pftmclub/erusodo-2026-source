@@ -1,0 +1,33 @@
+#include "ServerDefine.h"
+
+//////////////////////////////////////////////////////////////////////////
+// for visual assist
+
+#ifndef EVENT_HANDLER
+#define EVENT_HANDLER( eventid )
+#endif
+
+#ifndef EVENT_HANDLER_NOPARAM
+#define EVENT_HANDLER_NOPARAM( eventid )
+#endif
+
+#ifndef _EVENT_HANDLER
+#define _EVENT_HANDLER( eventid, structtype )
+#endif
+
+//////////////////////////////////////////////////////////////////////////
+//{{ 2026-08-18 MARCH2015gc
+
+#ifdef SERV_PROFESSION_SYSTEM
+
+_EVENT_HANDLER( EGS_PROFESSION_SELECT_REQ, KEGS_PROFESSION_SELECT_REQ );
+_EVENT_HANDLER( EGS_PROFESSION_CHANGE_REQ, KEGS_PROFESSION_CHANGE_REQ );
+_EVENT_HANDLER( EGS_PROFESSION_ANVIL_USE_REQ, KEGS_PROFESSION_ANVIL_USE_REQ );
+//{{ 2026-09-03 MARCH2015gc
+_EVENT_HANDLER( EGS_PROFESSION_ANVIL_SYNC_REQ, KEGS_PROFESSION_ANVIL_SYNC_REQ );
+_EVENT_HANDLER( EGS_PROFESSION_ANVIL_CHEAT_REQ, KEGS_PROFESSION_ANVIL_CHEAT_REQ );
+_EVENT_HANDLER( DBE_PROFESSION_ANVIL_GRANT_ACK, KDBE_PROFESSION_ANVIL_GRANT_ACK );
+//}}
+
+#endif //SERV_PROFESSION_SYSTEM
+//}}

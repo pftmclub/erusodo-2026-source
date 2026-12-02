@@ -1,0 +1,54 @@
+﻿INIT = {
+	WAIT_STATE_ID = "HAGERS_WAIT",
+	MODEL_MOVE_BONE_NAME = "Bip01",
+	MODEL_NAME = "UI_NPC_HAGERS.x",
+	COME_IN_STATE_ID = "HAGERS_COME_IN",
+	ANIM_XET_NAME = "UI_NPC_HAGERS.XET",
+	POS = {
+		370,
+		-170,
+		0
+	},
+	SCALE = {
+		-0.8,
+		0.8,
+		1
+	}
+}
+HAGERS_WAIT = {
+	PLAY_SPEED = 0.3,
+	ANIM_NAME = "Wait",
+	PLAY_TYPE = XSKIN_ANIM_PLAYTYPE.XAP_LOOP,
+	TRANSITION = FALSE,
+	POS = {
+		370,
+		-170,
+		0
+	},
+	SCALE = {
+		-0.8,
+		0.8,
+		1
+	}
+}
+HAGERS_COME_IN = {
+	PLAY_SPEED = 1,
+	ANIM_NAME = "Walk",
+	PLAY_COUNT = 1,
+	PLAY_TYPE = XSKIN_ANIM_PLAYTYPE.XAP_ONE,
+	TRANSITION = FALSE,
+	POS = {
+		-240,
+		-170,
+		0
+	},
+	END_TALK = {
+		REMAIN_TIME = 2,
+		POS = {
+			230,
+			130
+		},
+		TYPE = TALK_BOX_TYPE.TBT_FROM_DOWN_LEFT,
+		STRING = STR_ID_1007
+	}
+}

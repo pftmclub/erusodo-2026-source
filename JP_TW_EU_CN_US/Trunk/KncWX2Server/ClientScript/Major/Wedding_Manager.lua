@@ -1,0 +1,78 @@
+﻿WEDDING_BEHAVIOR_NOTICE = {
+	{
+		1,
+		3,
+		STR_ID_24497
+	},
+	{
+		6,
+		5,
+		STR_ID_24498
+	},
+	{
+		8,
+		5,
+		STR_ID_24499
+	},
+	{
+		16,
+		5,
+		STR_ID_24500
+	},
+	{
+		52,
+		5,
+		STR_ID_24501,
+		TRUE
+	},
+	{
+		56,
+		3,
+		STR_ID_24502
+	},
+	{
+		60,
+		3,
+		STR_ID_24503
+	}
+}
+WEDDING_BEHAVIOR_MOVE = {
+	{
+		6,
+		WEDDING_POS_MOVE_TYPE.WPMT_WEDDING_START
+	},
+	{
+		16,
+		WEDDING_POS_MOVE_TYPE.WPMT_OFFICIANT_START
+	}
+}
+WEDDING_BEHAVIOR_SOUND = {
+	{
+		8,
+		"WeddingMarch_Enter.ogg"
+	},
+	{
+		52,
+		"WeddingMarch_Exit.ogg"
+	}
+}
+WEDDING_BEHAVIOR_EFFECTSET = {
+	{
+		52,
+		"EffectSet_Wedding_Heart_07",
+		WEDDING_EFFECTSET_POS_TYPE.WEPT_BRIDE
+	},
+	{
+		52,
+		"EffectSet_Wedding_Heart_07",
+		WEDDING_EFFECTSET_POS_TYPE.WEPT_GROOM
+	},
+	{
+		56,
+		"EffectSet_Wedding_Heart_08",
+		WEDDING_EFFECTSET_POS_TYPE.WEPT_CUSTOM,
+		-25,
+		46,
+		1124
+	}
+}
